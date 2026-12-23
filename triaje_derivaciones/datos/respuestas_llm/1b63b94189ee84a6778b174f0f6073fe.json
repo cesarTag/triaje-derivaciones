@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor torácico opresivo\", \"estado\": \"afirmado\", \"cita\": \"dolor torácico opresivo\"}, {\"nombre\": \"sudoración\", \"estado\": \"afirmado\", \"cita\": \"sudoración\"}], \"otros_hallazgos\": [{\"descripcion\": \"náuseas\", \"estado\": \"afirmado\", \"cita\": \"náuseas\", \"sistema\": \"digestivo\"}], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Dolor torácico opresivo con síntomas de alarma en horas\", \"cita\": \"dolor torácico opresivo en reposo desde hace 2 horas\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2103,
+  "tokens_salida": 218
+}

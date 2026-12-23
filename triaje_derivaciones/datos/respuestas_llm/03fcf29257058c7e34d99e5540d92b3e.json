@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Fiebre alta con ampollas generalizadas y lesiones en los genitales.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"fiebre\",\"estado\":\"afirmado\",\"cita\":\"Fiebre alta\"},{\"nombre\":\"erupción\",\"estado\":\"afirmado\",\"cita\":\"ampollas generalizadas\"},{\"nombre\":\"lesiones en mucosas\",\"estado\":\"afirmado\",\"cita\":\"lesiones en los genitales\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Erupción extensa con fiebre y lesiones mucosas\",\"cita\":\"Fiebre alta con ampollas generalizadas y lesiones en los genitales.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'ampollas generalizadas', y aunque se extrae 'erupción' y 'lesiones en mucosas', el término 'ampollas' por sí mismo es un hallazgo específico que debería estar más representado o considerado en la descripción de la erupción.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1240,
+  "tokens_salida": 97
+}

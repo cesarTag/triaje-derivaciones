@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fiebre alta con rigidez de nuca y manchas en la piel.</texto>",
+  "contenido": "{\"motivo\": \"Fiebre alta con rigidez de nuca y manchas en la piel\", \"cita\": \"Fiebre alta con rigidez de nuca y manchas en la piel.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 51
+}

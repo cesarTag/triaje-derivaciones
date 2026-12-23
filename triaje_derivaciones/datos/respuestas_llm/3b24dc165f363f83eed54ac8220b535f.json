@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Mareo leve al levantarse rápido.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"mareos\",\"estado\":\"afirmado\",\"cita\":\"Mareo leve al levantarse rápido\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Síntoma leve sin riesgo vital inmediato\",\"cita\":\"Mareo leve al levantarse rápido\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Mareo leve al levantarse rápido', lo cual se puede clasificar mejor como 'mareos' bajo el catálogo de hallazgos, pero la extracción solo lo lista como 'mareos' sin especificar la causa o el contexto de la alarma.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"El mareo al levantarse rápido (hipotensión ortostática) es un síntoma que, aunque leve, debe ser evaluado. La guía establece que 'síntomas que limitan la vida diaria o que cambian con rapidez, sin riesgo inmediato' son 'Preferente'. Clasificarlo como 'Regular' subestima el riesgo potencial de desmayo o síncope.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1178,
+  "tokens_salida": 198
+}

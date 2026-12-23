@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"hipertensión\", \"estado\": \"afirmado\", \"cita\": \"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"alta\", \"evolucion\": \"persiste o no mejora con tratamiento\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Hipertensión no controlada, requiere ajuste terapéutico.\", \"cita\": \"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\", \"urgencia\": \"Preferente\"}}",
+  "tokens_entrada": 2103,
+  "tokens_salida": 186
+}

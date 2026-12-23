@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Convulsión por primera vez hace una hora, sigue confuso.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica como 'Urgente' por 'Convulsión reciente con alteración del estado mental'. Aunque es un signo de alarma, la guía define 'Urgente' con criterios muy específicos (ej. dolor opresivo, sangrado digestivo, etc.). La convulsión reciente con alteración del estado mental es un signo de alarma que justifica una evaluación urgente, pero la justificación debe ser más precisa o el nivel de urgencia debe ser revisado si no encaja en los ejemplos dados.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"desmayo\", \"estado\": \"afirmado\", \"cita\": \"Convulsión por primera vez hace una hora\"}, {\"nombre\": \"dolor torácico opresivo\", \"estado\": \"negado\", \"cita\": \"Convulsión por primera vez hace una hora\"}], \"otros_hallazgos\": [{\"descripcion\": \"confuso\", \"estado\": \"afirmado\", \"cita\": \"sigue confuso\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Convulsión reciente con alteración del estado mental requiere evaluación urgente.\", \"cita\": \"Convulsión por primera vez hace una hora\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2220,
+  "tokens_salida": 216
+}

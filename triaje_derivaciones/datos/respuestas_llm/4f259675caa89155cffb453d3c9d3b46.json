@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Melena desde hace dos días con palidez.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"deposiciones negras\",\"estado\":\"afirmado\",\"cita\":\"Melena desde hace dos días\"}],\"otros_hallazgos\":[{\"descripcion\":\"palidez\",\"estado\":\"afirmado\",\"cita\":\"con palidez\",\"sistema\":\"otro\"}],\"agudeza\":\"días\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Sangrado digestivo con evolución de dos días\",\"cita\":\"Melena desde hace dos días\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica el sangrado digestivo como 'Urgente' si hay riesgo vital o daño grave en pocas horas o días. Melena desde hace dos días (sangrado digestivo) debería considerarse al menos 'Urgente' o, si se interpreta como un sangrado activo y significativo, debería elevarse la alarma, ya que la guía lo menciona como ejemplo de riesgo vital.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1204,
+  "tokens_salida": 122
+}

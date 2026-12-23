@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"palpitaciones\",\"estado\":\"afirmado\",\"cita\":\"palpitaciones frecuentes\"},{\"nombre\":\"extrasístoles\",\"estado\":\"afirmado\",\"cita\":\"extrasístoles\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"cardiovascular\",\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable sin alarma inmediata\",\"cita\":\"Control por palpitaciones frecuentes desde hace tres semanas\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'palpitaciones frecuentes desde hace tres semanas', lo cual es un hallazgo que debería estar listado en 'hallazgos' o 'otros_hallazgos' si se considera un síntoma activo, aunque ya se ha listado 'palpitaciones'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1211,
+  "tokens_salida": 95
+}

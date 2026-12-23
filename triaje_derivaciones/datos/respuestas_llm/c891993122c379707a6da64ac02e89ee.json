@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.</texto>",
+  "contenido": "{\"motivo\": \"Esguince de tobillo con mejoría\", \"cita\": \"Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 632,
+  "tokens_salida": 48
+}

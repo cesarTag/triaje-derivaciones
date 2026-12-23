@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de hombro\",\"estado\":\"afirmado\",\"cita\":\"Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dolor persistente que limita el trabajo', lo cual se mapea mejor como 'dolor persistente que no mejora con tratamiento' (criterio de Preferente) y no solo como 'dolor de hombro'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1231,
+  "tokens_salida": 88
+}

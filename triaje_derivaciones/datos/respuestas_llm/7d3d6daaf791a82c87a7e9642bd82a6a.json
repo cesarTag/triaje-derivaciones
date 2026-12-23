@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Herida superficial en la rodilla por caída, ya cicatrizando.</texto>",
+  "contenido": "{\n  \"motivo\": \"Herida superficial en rodilla, ya cicatrizando\",\n  \"cita\": \"Herida superficial en la rodilla por caída, ya cicatrizando.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 626,
+  "tokens_salida": 53
+}

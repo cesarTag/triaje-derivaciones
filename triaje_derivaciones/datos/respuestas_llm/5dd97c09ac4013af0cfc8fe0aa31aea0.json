@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Hemorroides con sangrado leve ocasional al defecar.</texto>",
+  "contenido": "{\n  \"motivo\": \"Sangrado leve ocasional al defecar por hemorroides\",\n  \"cita\": \"Hemorroides con sangrado leve ocasional al defecar.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 53
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico\",\"estado\":\"negado\",\"cita\":\"Sin dolor de pecho\"},{\"nombre\":\"falta de aire\",\"estado\":\"negado\",\"cita\":\"ni falta de aire\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de rutina sin síntomas de alarma\",\"cita\":\"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'antecedente familiar', que debería registrarse como un hallazgo o en 'otros_hallazgos' si es relevante para la clasificación, aunque no es un síntoma activo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1214,
+  "tokens_salida": 79
+}

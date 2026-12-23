@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>No siente las piernas y tiene incontinencia de orina desde anoche.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"pérdida de fuerza\", \"estado\": \"afirmado\", \"cita\": \"No siente las piernas\"}, {\"nombre\": \"incontinencia\", \"estado\": \"afirmado\", \"cita\": \"incontinencia de orina desde anoche\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": true, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Pérdida de fuerza e incontinencia recientes, requiere evaluación\", \"cita\": \"No siente las piernas y tiene incontinencia de orina desde anoche.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2092,
+  "tokens_salida": 187
+}

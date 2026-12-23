@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Sin vómitos con sangre ni deposiciones negras, dolor abdominal leve tras comidas.</texto>",
+  "contenido": "{\"motivo\": \"Dolor abdominal leve tras comidas\", \"cita\": \"dolor abdominal leve tras comidas\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 31
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Heces negras como alquitrán desde ayer y debilidad marcada.</texto>",
+  "contenido": "{\n  \"motivo\": \"Sangrado digestivo alto o bajo\",\n  \"cita\": \"Heces negras como alquitrán desde ayer y debilidad marcada.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 50
+}

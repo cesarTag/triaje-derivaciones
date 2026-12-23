@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"fractura expuesta\", \"estado\": \"afirmado\", \"cita\": \"Fractura expuesta de tibia tras una caída\"}, {\"nombre\": \"sangrado\", \"estado\": \"afirmado\", \"cita\": \"con sangrado\"}, {\"nombre\": \"deformidad\", \"estado\": \"afirmado\", \"cita\": \"deformidad visible\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"Traumatología\", \"lectura_de_la_guia\": {\"razon\": \"Fractura expuesta con sangrado es riesgo de daño grave\", \"cita\": \"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2094,
+  "tokens_salida": 211
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Hematemesis abundante hace una hora.</texto>",
+  "contenido": "{\n  \"motivo\": \"Hematemesis abundante hace una hora\",\n  \"cita\": \"Hematemesis abundante hace una hora.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 619,
+  "tokens_salida": 44
+}

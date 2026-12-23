@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica la hipertensión no controlada como 'Preferente' si limita la vida diaria o cambia con rapidez. El texto describe cifras de 170/100 en los últimos controles, lo cual, aunque no es una emergencia vital inmediata, sí representa un riesgo significativo que debería elevar la clasificación de urgencia o al menos ser más específico en su justificación, ya que la guía menciona 'hipertensión sin control' como ejemplo de 'Preferente', pero el nivel de cifras reportado sugiere una necesidad de valoración más alta que solo 'Preferente' si no se especifica el contexto de la limitación de la vida diaria.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1241,
+  "tokens_salida": 174
+}

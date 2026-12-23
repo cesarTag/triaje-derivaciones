@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Pérdida de fuerza en ambas piernas y no logra retener las deposiciones.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"pérdida de fuerza\",\"estado\":\"afirmado\",\"cita\":\"Pérdida de fuerza en ambas piernas\"},{\"nombre\":\"incontinencia\",\"estado\":\"afirmado\",\"cita\":\"no logra retener las deposiciones\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":true,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Pérdida de fuerza e incontinencia sugieren daño grave\",\"cita\":\"Pérdida de fuerza en ambas piernas y no logra retener las deposiciones\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Pérdida de fuerza en ambas piernas', lo cual se mapea al hallazgo 'pérdida de fuerza' en el catálogo, pero la extracción solo lo registra como 'pérdida de fuerza' sin especificar la localización (piernas), lo cual es menos específico que lo indicado en el texto.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1235,
+  "tokens_salida": 107
+}

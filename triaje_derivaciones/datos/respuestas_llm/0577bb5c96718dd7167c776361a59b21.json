@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control de colon irritable estable, sin sangrado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"colon irritable\",\"estado\":\"afirmado\",\"cita\":\"Control de colon irritable estable\"},{\"nombre\":\"sangrado\",\"estado\":\"negado\",\"cita\":\"sin sangrado\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición conocida sin alarma\",\"cita\":\"Control de colon irritable estable\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'estable', lo cual es un estado que debería reflejarse en la evolución o en la descripción general, aunque no es un hallazgo específico del catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1194,
+  "tokens_salida": 73
+}

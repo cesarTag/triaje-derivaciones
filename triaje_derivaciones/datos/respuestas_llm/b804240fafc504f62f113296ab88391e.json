@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.</texto>",
+  "contenido": "{\"motivo\": \"Bocio con dificultad para tragar\", \"cita\": \"Bocio que creció en los últimos meses con dificultad leve para tragar\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 634,
+  "tokens_salida": 42
+}

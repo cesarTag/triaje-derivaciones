@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Colonoscopía de tamizaje a los 50 años\",\n  \"cita\": \"Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 630,
+  "tokens_salida": 59
+}

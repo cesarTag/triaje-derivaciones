@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor torácico al presionar las costillas tras un golpe, leve.</texto>",
+  "contenido": "{\"motivo\": \"Dolor torácico tras golpe\", \"cita\": \"Dolor torácico al presionar las costillas tras un golpe, leve.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 42
+}

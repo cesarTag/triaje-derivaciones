@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Vómitos aislados por una comida en mal estado, ya sin síntomas.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"vómitos\", \"estado\": \"antecedente\", \"cita\": \"Vómitos aislados por una comida en mal estado, ya sin síntomas\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntoma pasado y sin síntomas activos, sin alarma\", \"cita\": \"Vómitos aislados por una comida en mal estado, ya sin síntomas.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2093,
+  "tokens_salida": 165
+}

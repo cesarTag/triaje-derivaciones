@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Mareo ocasional al estar mucho tiempo de pie.</texto>",
+  "contenido": "{\"motivo\": \"Mareo ocasional al estar mucho tiempo de pie\", \"cita\": \"Mareo ocasional al estar mucho tiempo de pie.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 622,
+  "tokens_salida": 39
+}

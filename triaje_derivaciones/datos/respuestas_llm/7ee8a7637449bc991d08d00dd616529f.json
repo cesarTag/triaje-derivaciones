@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"colonoscopía\", \"estado\": \"afirmado\", \"cita\": \"Solicita colonoscopía de tamizaje a los 50 años\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"tamizaje o certificado\", \"especialidad_mencionada\": \"gastroenterología\", \"lectura_de_la_guia\": {\"razon\": \"Control preventivo sin síntomas de alarma\", \"cita\": \"Solicita colonoscopía de tamizaje a los 50 años\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2095,
+  "tokens_salida": 163
+}

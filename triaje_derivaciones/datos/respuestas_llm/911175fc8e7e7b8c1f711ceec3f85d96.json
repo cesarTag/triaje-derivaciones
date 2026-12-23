@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"psoriasis\",\"estado\":\"afirmado\",\"cita\":\"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona que la psoriasis afecta las manos y el trabajo, lo cual implica un impacto funcional que debería registrarse.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica como 'Preferente' síntomas que limitan la vida diaria o que cambian con rapidez, sin riesgo inmediato. Dado que la psoriasis extensa y refractaria afecta la funcionalidad (manos y trabajo), y no se menciona un riesgo vital inmediato, la clasificación de 'Preferente' es correcta según la guía, pero se debe asegurar que el impacto funcional se registre para justificarlo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1214,
+  "tokens_salida": 169
+}

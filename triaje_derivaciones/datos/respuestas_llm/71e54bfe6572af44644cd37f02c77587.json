@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.</texto>",
+  "contenido": "{\"motivo\": \"Reflujo ocasional que mejora con la dieta\", \"cita\": \"Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 631,
+  "tokens_salida": 48
+}

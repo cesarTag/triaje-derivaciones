@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Certificado para actividad física, sin síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"tamizaje o certificado\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Consulta para certificado sin síntomas de alarma\",\"cita\":\"Certificado para actividad física, sin síntomas.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": []\n}",
+  "tokens_entrada": 1162,
+  "tokens_salida": 12
+}

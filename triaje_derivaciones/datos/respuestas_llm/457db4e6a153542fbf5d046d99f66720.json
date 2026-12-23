@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Fiebre alta con ampollas generalizadas y lesiones en los genitales.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"fiebre\", \"estado\": \"afirmado\", \"cita\": \"Fiebre alta\"}, {\"nombre\": \"erupción\", \"estado\": \"afirmado\", \"cita\": \"ampollas generalizadas\"}, {\"nombre\": \"lesiones en mucosas\", \"estado\": \"afirmado\", \"cita\": \"lesiones en los genitales\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Erupción extensa con fiebre y lesiones mucosas\", \"cita\": \"Fiebre alta con ampollas generalizadas y lesiones en los genitales.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2093,
+  "tokens_salida": 203
+}

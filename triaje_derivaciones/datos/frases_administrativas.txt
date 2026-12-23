@@ -1,0 +1,15 @@
+# Frases que aparecen en al menos 10 derivaciones distintas de datos/derivaciones.csv.
+# Generado con: triaje aprender-frases-administrativas. Las líneas con # se ignoran.
+Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.
+Derivación desde atención primaria.
+Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.
+La persona prefiere ser contactada por el centro para coordinar la hora.
+No tiene alergias conocidas a medicamentos.
+Paciente en control en el centro de salud familiar desde hace varios años.
+Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta.
+Se conversó con la persona y acepta la derivación.
+Se entregaron indicaciones generales y se explicó el motivo de la derivación.
+Se registran peso y talla en la ficha del centro.
+Se solicita evaluación por el especialista según los criterios de la red.
+Toma sus medicamentos habituales según indicación y asiste a sus controles.
+Vive con su familia y trabaja en jornada completa.

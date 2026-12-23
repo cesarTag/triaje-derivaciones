@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Pérdida brusca de la visión de un ojo esta mañana.</texto>",
+  "contenido": "{\"motivo\": \"Pérdida brusca de la visión de un ojo\", \"cita\": \"Pérdida brusca de la visión de un ojo esta mañana.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 626,
+  "tokens_salida": 47
+}

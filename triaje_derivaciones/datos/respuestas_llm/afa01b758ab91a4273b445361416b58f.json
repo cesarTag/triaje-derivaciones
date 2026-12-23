@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace un año.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía establece que 'desmayo con palpitaciones' es un signo de riesgo vital o de daño grave en pocas horas o días, lo que justifica la etiqueta 'Urgente'. La extracción lo ha clasificado correctamente, pero el detalle de la razón es demasiado general y no cita la regla específica de la guía.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"desmayo\", \"estado\": \"afirmado\", \"cita\": \"Desmayo súbito esta mañana\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"con palpitaciones intensas\"}, {\"nombre\": \"infarto\", \"estado\": \"antecedente\", \"cita\": \"antecedente de infarto hace un año\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"Cardiología\", \"lectura_de_la_guia\": {\"razon\": \"Desmayo con palpitaciones es riesgo vital en horas.\", \"cita\": \"Desmayo súbito esta mañana con palpitaciones intensas\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2189,
+  "tokens_salida": 210
+}

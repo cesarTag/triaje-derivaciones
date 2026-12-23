@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Vomitó sangre fresca esta mañana.</texto>",
+  "contenido": "{\"motivo\": \"Vómito de sangre fresca\", \"cita\": \"Vomitó sangre fresca esta mañana.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 619,
+  "tokens_salida": 34
+}

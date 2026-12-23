@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"esguince\",\"estado\":\"antecedente\",\"cita\":\"Esguince de tobillo hace dos semanas\"},{\"nombre\":\"deformidad\",\"estado\":\"negado\",\"cita\":\"sin deformidad\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de lesión estable sin alarma vital\",\"cita\":\"Esguince de tobillo hace dos semanas\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'tobillo' que es un detalle anatómico que debería estar en el nombre del hallazgo o en otros hallazgos para mayor especificidad, aunque el hallazgo principal 'esguince' está capturado.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1216,
+  "tokens_salida": 85
+}

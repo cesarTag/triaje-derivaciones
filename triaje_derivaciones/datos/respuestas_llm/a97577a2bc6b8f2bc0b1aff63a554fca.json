@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Melena desde hace dos días con palidez.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"deposiciones negras\", \"estado\": \"afirmado\", \"cita\": \"Melena desde hace dos días\"}], \"otros_hallazgos\": [{\"descripcion\": \"palidez\", \"estado\": \"afirmado\", \"cita\": \"con palidez\", \"sistema\": \"otro\"}], \"agudeza\": \"días\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Sangrado digestivo con evolución de dos días\", \"cita\": \"Melena desde hace dos días\", \"urgencia\": \"Preferente\"}}",
+  "tokens_entrada": 2086,
+  "tokens_salida": 171
+}

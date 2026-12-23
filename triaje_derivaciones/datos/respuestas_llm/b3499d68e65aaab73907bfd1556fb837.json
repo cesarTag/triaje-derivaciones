@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"deposiciones negras\",\"estado\":\"afirmado\",\"cita\":\"Deposiciones negras\"},{\"nombre\":\"hemoglobina baja\",\"estado\":\"afirmado\",\"cita\":\"hemoglobina baja\"}],\"otros_hallazgos\":[{\"descripcion\":\"mareos\",\"estado\":\"afirmado\",\"cita\":\"mareos\",\"sistema\":\"otro\"}],\"agudeza\":\"días\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Sangrado digestivo y anemia sugieren riesgo de daño grave.\",\"cita\":\"Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'mareos' que, según el catálogo, debería estar clasificado bajo 'generales' como 'mareos' o, si se considera un síntoma de alarma, debe ser evaluado en la lectura de la guía.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1247,
+  "tokens_salida": 87
+}

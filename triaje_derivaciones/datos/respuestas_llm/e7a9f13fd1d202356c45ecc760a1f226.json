@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>sudor excesivo, temblores, insomnio, con pensamientos suicidas.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"insomnio\", \"estado\": \"afirmado\", \"cita\": \"insomnio\"}, {\"nombre\": \"ideación suicida\", \"estado\": \"afirmado\", \"cita\": \"pensamientos suicidas\"}], \"otros_hallazgos\": [{\"descripcion\": \"sudor excesivo\", \"estado\": \"afirmado\", \"cita\": \"sudor excesivo\", \"sistema\": \"otro\"}, {\"descripcion\": \"temblores\", \"estado\": \"afirmado\", \"cita\": \"temblores\", \"sistema\": \"otro\"}], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Ideación suicida presente requiere valoración urgente\", \"cita\": \"con pensamientos suicidas\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2094,
+  "tokens_salida": 228
+}

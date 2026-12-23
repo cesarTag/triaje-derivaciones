@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"reflujo\",\"estado\":\"afirmado\",\"cita\":\"Reflujo ocasional\"},{\"nombre\":\"vómitos\",\"estado\":\"negado\",\"cita\":\"sin vómitos ni baja de peso\"},{\"nombre\":\"baja de peso\",\"estado\":\"negado\",\"cita\":\"sin vómitos ni baja de peso\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable con síntomas leves\",\"cita\":\"Reflujo ocasional que mejora con la dieta\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Reflujo ocasional que mejora con la dieta', lo cual implica un hallazgo de 'reflujo' que está afirmado, pero la extracción solo lo lista como 'reflujo' sin especificar la naturaleza 'ocasional' o la mejora, lo cual es un detalle importante para el contexto.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1239,
+  "tokens_salida": 104
+}

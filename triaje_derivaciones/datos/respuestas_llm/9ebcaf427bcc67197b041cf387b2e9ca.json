@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Ánimo bajo leve por duelo, sin ideas de hacerse daño.</texto>",
+  "contenido": "{\n  \"motivo\": \"Ánimo bajo leve por duelo\",\n  \"cita\": \"Ánimo bajo leve por duelo, sin ideas de hacerse daño.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 48
+}

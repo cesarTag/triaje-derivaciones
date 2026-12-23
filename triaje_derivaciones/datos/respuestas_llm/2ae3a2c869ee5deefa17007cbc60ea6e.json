@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Consulta por miopía y control de la vista; derivar a oftalmología.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"miopía\", \"estado\": \"afirmado\", \"cita\": \"Consulta por miopía\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"tamizaje o certificado\", \"especialidad_mencionada\": \"oftalmología\", \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable, sin alarma inmediata\", \"cita\": \"Consulta por miopía y control de la vista\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2095,
+  "tokens_salida": 147
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico opresivo\",\"estado\":\"afirmado\",\"cita\":\"Dolor en el pecho tipo peso, apretado\"},{\"nombre\":\"vómitos\",\"estado\":\"afirmado\",\"cita\":\"ganas de vomitar\"}],\"otros_hallazgos\":[{\"descripcion\":\"sudor\",\"estado\":\"afirmado\",\"cita\":\"con sudor\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor opresivo con síntomas de alarma, riesgo vital.\",\"cita\":\"Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'ganas de vomitar', lo cual se ha extraído como 'vómitos' en el hallazgo, pero el término más preciso y que se relaciona con el catálogo es 'náuseas' (en generales) o simplemente 'vómitos' si se interpreta como un síntoma presente. Dado que el texto dice 'ganas de vomitar', se ha capturado como un síntoma digestivo, pero no se ha registrado el síntoma de náuseas en el catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1264,
+  "tokens_salida": 144
+}

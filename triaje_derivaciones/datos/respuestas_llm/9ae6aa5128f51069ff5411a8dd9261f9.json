@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Perdió el conocimiento de forma súbita y tuvo taquicardia.</texto>",
+  "contenido": "{\"motivo\": \"Pérdida de conocimiento súbita y taquicardia\", \"cita\": \"Perdió el conocimiento de forma súbita y tuvo taquicardia.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 50
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control de depresión estable con tratamiento, sin cambios recientes.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"depresión\",\"estado\":\"afirmado\",\"cita\":\"Control de depresión estable con tratamiento\"},{\"nombre\":\"ánimo bajo\",\"estado\":\"afirmado\",\"cita\":\"Control de depresión estable con tratamiento\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición conocida sin alarma\",\"cita\":\"Control de depresión estable con tratamiento\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Control de depresión estable con tratamiento', lo cual implica la presencia de 'depresión' como condición tratada, pero solo se registra 'depresión' y no se considera el estado de 'control estable' como un hallazgo más específico o relevante para la extracción.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1204,
+  "tokens_salida": 95
+}

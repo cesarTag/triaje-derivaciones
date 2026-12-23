@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de cabeza súbito, el peor de su vida, con vómitos.</texto>",
+  "contenido": "{\"motivo\": \"Dolor de cabeza súbito y severo\", \"cita\": \"Dolor de cabeza súbito, el peor de su vida, con vómitos.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 49
+}

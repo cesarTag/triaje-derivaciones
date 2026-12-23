@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"colonoscopía\",\"estado\":\"afirmado\",\"cita\":\"Solicita colonoscopía de tamizaje a los 50 años\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"tamizaje o certificado\",\"especialidad_mencionada\":\"gastroenterología\",\"lectura_de_la_guia\":{\"razon\":\"Control preventivo sin síntomas de alarma\",\"cita\":\"Solicita colonoscopía de tamizaje a los 50 años\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin síntomas', lo cual es un hallazgo relevante que debería registrarse, aunque sea para confirmar la ausencia de síntomas de alarma.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1212,
+  "tokens_salida": 68
+}

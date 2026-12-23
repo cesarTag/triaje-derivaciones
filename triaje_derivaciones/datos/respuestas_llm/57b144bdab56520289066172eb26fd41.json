@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"hipertensión bien controlada\"},{\"nombre\":\"dolor torácico\",\"estado\":\"negado\",\"cita\":\"sin dolor torácico\"},{\"nombre\":\"palpitaciones\",\"estado\":\"negado\",\"cita\":\"ni palpitaciones\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición crónica sin alarma\",\"cita\":\"Control anual de paciente con hipertensión bien controlada\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Control anual de paciente con hipertensión bien controlada', lo cual implica un control de condición estable, pero no se ha registrado ningún hallazgo específico de la categoría 'generales' o 'cardiovascular' que deba estar presente en la extracción, más allá de la hipertensión ya listada.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1233,
+  "tokens_salida": 102
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Consulta por miopía y control de la vista; derivar a oftalmología.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control de miopía y vista\",\n  \"cita\": \"Consulta por miopía y control de la vista\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 630,
+  "tokens_salida": 45
+}

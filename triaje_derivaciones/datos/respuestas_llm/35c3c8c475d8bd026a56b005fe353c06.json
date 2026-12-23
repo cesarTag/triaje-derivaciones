@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza.</texto>",
+  "contenido": "{\"motivo\": \"Dolor lumbar con irradiación a la pierna\", \"cita\": \"Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 48
+}

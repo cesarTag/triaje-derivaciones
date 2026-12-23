@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dice que piensa en quitarse la vida casi todos los días.</texto>",
+  "contenido": "{\n  \"motivo\": \"Ideación suicida recurrente\",\n  \"cita\": \"Dice que piensa en quitarse la vida casi todos los días.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 624,
+  "tokens_salida": 48
+}

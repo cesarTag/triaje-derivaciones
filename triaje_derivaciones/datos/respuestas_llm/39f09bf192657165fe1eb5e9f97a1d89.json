@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Hormigueo en las manos al despertar.</texto>\n\n<extraccion>{\"hallazgos\":[],\"otros_hallazgos\":[{\"descripcion\":\"hormigueo en las manos al despertar\",\"estado\":\"afirmado\",\"cita\":\"Hormigueo en las manos al despertar.\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Síntoma leve sin alarma inmediata, requiere evaluación.\",\"cita\":\"Hormigueo en las manos al despertar.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El 'hormigueo en las manos al despertar' debería estar clasificado bajo el sistema 'cardiovascular' o 'musculoesquelético' si se considera un síntoma neurológico/circulatorio, o al menos en 'otro' con mayor especificidad, pero no se ha detectado una omisión grave.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1200,
+  "tokens_salida": 105
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.\"},{\"nombre\":\"dolor torácico\",\"estado\":\"negado\",\"cita\":\"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.\"},{\"nombre\":\"palpitaciones\",\"estado\":\"negado\",\"cita\":\"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Regular' el control de una condición estable, pero la justificación debe ser más precisa. El texto describe un control anual de una condición estable (HTA bien controlada) y la ausencia de síntomas de alarma, lo cual justifica 'Regular', pero la lectura no debe basarse en la ausencia de síntomas de alarma, sino en el contexto de control estable.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1289,
+  "tokens_salida": 120
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Fractura de muñeca consolidada, control a los tres meses.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"fractura\", \"estado\": \"antecedente\", \"cita\": \"Fractura de muñeca consolidada\"}], \"otros_hallazgos\": [], \"agudeza\": \"meses o más\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de una condición estable sin alarma\", \"cita\": \"Fractura de muñeca consolidada, control a los tres meses.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2090,
+  "tokens_salida": 146
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.</texto>",
+  "contenido": "{\"motivo\": \"Estrés laboral leve y manejo de síntomas\", \"cita\": \"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 43
+}

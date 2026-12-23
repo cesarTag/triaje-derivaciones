@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor abdominal súbito muy intenso con abdomen duro como tabla.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor abdominal\", \"estado\": \"afirmado\", \"cita\": \"Dolor abdominal súbito muy intenso\"}, {\"nombre\": \"dolor\", \"estado\": \"afirmado\", \"cita\": \"Dolor abdominal súbito muy intenso\"}], \"otros_hallazgos\": [{\"descripcion\": \"abdomen duro como tabla\", \"estado\": \"afirmado\", \"cita\": \"con abdomen duro como tabla\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Dolor abdominal súbito e intenso, requiere evaluación urgente.\", \"cita\": \"Dolor abdominal súbito muy intenso\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2090,
+  "tokens_salida": 209
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Melena desde hace dos días con palidez.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica el sangrado digestivo como 'Urgente' si hay riesgo vital o daño grave en pocas horas o días. Melena desde hace dos días (sangrado digestivo) debería considerarse al menos 'Urgente' o, si se interpreta como un sangrado activo y significativo, debería elevarse la alarma, ya que la guía lo menciona como ejemplo de riesgo vital.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"deposiciones negras\", \"estado\": \"afirmado\", \"cita\": \"Melena\"}, {\"nombre\": \"sangrado\", \"estado\": \"afirmado\", \"cita\": \"Melena\"}], \"otros_hallazgos\": [{\"descripcion\": \"palidez\", \"estado\": \"afirmado\", \"cita\": \"palidez\", \"sistema\": \"otro\"}], \"agudeza\": \"días\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Sangrado digestivo de dos días sugiere riesgo de daño grave.\", \"cita\": \"Melena desde hace dos días\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2192,
+  "tokens_salida": 192
+}

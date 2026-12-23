@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control de dermatitis atópica estable con crema, sin brotes recientes.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dermatitis\", \"estado\": \"afirmado\", \"cita\": \"Control de dermatitis atópica estable\"}, {\"nombre\": \"dermatitis\", \"estado\": \"negado\", \"cita\": \"sin brotes recientes\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable sin alarma\", \"cita\": \"Control de dermatitis atópica estable\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2091,
+  "tokens_salida": 165
+}

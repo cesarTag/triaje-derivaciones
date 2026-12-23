@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Debilidad de un lado del cuerpo y dificultad para hablar desde hace una hora.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"pérdida de fuerza\", \"estado\": \"afirmado\", \"cita\": \"Debilidad de un lado del cuerpo\"}, {\"nombre\": \"dolor torácico\", \"estado\": \"negado\", \"cita\": \"N/A\"}], \"otros_hallazgos\": [{\"descripcion\": \"dificultad para hablar\", \"estado\": \"afirmado\", \"cita\": \"dificultad para hablar\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": true, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Debilidad y dificultad para hablar en horas, riesgo neurológico\", \"cita\": \"Debilidad de un lado del cuerpo y dificultad para hablar desde hace una hora.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2092,
+  "tokens_salida": 220
+}

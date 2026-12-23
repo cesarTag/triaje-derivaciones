@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Crisis de angustia cada semana con temor a salir de casa.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"crisis de angustia\", \"estado\": \"afirmado\", \"cita\": \"Crisis de angustia\"}, {\"nombre\": \"temor a salir\", \"estado\": \"afirmado\", \"cita\": \"temor a salir de casa\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"persiste o no mejora con tratamiento\", \"impacto_funcional\": true, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Síntomas de ansiedad que limitan la vida diaria\", \"cita\": \"Crisis de angustia cada semana con temor a salir de casa.\", \"urgencia\": \"Preferente\"}}",
+  "tokens_entrada": 2089,
+  "tokens_salida": 183
+}

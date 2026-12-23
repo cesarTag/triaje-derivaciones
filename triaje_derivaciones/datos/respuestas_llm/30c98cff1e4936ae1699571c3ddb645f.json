@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Antecedente de hemorragia digestiva hace diez años, actualmente estable.</texto>",
+  "contenido": "{\"motivo\": \"Antecedente de hemorragia digestiva\", \"cita\": \"Antecedente de hemorragia digestiva hace diez años, actualmente estable.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 43
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Síncope en la oficina precedido de latidos muy rápidos.</texto>",
+  "contenido": "{\"motivo\": \"Síncope precedido de latidos muy rápidos\", \"cita\": \"Síncope en la oficina precedido de latidos muy rápidos.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 44
+}

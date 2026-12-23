@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dificultad para respirar intensa de inicio súbito, labios morados.</texto>",
+  "contenido": "{\"motivo\": \"Dificultad respiratoria aguda con cianosis\", \"cita\": \"Dificultad para respirar intensa de inicio súbito, labios morados.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 49
+}

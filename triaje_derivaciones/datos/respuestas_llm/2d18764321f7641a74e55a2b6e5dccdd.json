@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Molestia leve en el pecho al estirarse, sin otros síntomas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Molestia leve en el pecho al estirarse\",\n  \"cita\": \"Molestia leve en el pecho al estirarse, sin otros síntomas.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 627,
+  "tokens_salida": 54
+}

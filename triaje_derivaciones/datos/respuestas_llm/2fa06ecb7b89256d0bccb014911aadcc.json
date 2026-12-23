@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Convulsión por primera vez hace una hora, sigue confuso.</texto>",
+  "contenido": "{\"motivo\": \"Convulsión reciente con alteración del estado mental\", \"cita\": \"Convulsión por primera vez hace una hora, sigue confuso.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 44
+}

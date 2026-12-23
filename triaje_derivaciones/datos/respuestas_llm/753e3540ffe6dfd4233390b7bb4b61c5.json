@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor intenso en la pantorrilla hinchada y falta de aire repentina.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: Aunque el dolor intenso en la pantorrilla y la falta de aire sugieren alarma, la guía de urgencia requiere signos de riesgo vital o daño grave en pocas horas o días. La combinación de dolor intenso en la pierna y falta de aire, sin especificar la naturaleza del dolor (ej. opresivo) o la gravedad de la falta de aire, no justifica automáticamente la etiqueta 'Urgente' sin más información, aunque sí justifica una alta sospecha de urgencia.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor irradiado a la pierna\", \"estado\": \"afirmado\", \"cita\": \"Dolor intenso en la pantorrilla\"}, {\"nombre\": \"falta de aire\", \"estado\": \"afirmado\", \"cita\": \"falta de aire repentina\"}], \"otros_hallazgos\": [{\"descripcion\": \"hinchazón de la pantorrilla\", \"estado\": \"afirmado\", \"cita\": \"pantorrilla hinchada\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Dolor intenso y falta de aire sugieren riesgo de daño grave.\", \"cita\": \"Dolor intenso en la pantorrilla hinchada y falta de aire repentina.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2216,
+  "tokens_salida": 227
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Temblor leve en las manos cuando toma mucho café, sin otros síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[],\"otros_hallazgos\":[{\"descripcion\":\"temblor en las manos\",\"estado\":\"afirmado\",\"cita\":\"Temblor leve en las manos\",\"sistema\":\"otro\"}],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Síntoma leve sin alarma ni limitación funcional\",\"cita\":\"Temblor leve en las manos\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin otros síntomas', lo cual es una negación de síntomas adicionales, pero no es un hallazgo en sí mismo que deba registrarse como tal, por lo que no se considera una omisión grave, pero se debe revisar si hay algo más que se deba registrar.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1197,
+  "tokens_salida": 98
+}

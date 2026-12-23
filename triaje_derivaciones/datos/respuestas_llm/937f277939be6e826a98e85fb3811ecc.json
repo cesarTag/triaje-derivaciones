@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Evaluación de rinitis alérgica estacional; derivar a inmunología.</texto>",
+  "contenido": "{\n  \"motivo\": \"Evaluación de rinitis alérgica estacional\",\n  \"cita\": \"Evaluación de rinitis alérgica estacional\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 628,
+  "tokens_salida": 48
+}

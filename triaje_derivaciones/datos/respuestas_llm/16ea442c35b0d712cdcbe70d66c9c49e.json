@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Ánimo bajo leve por duelo, sin ideas de hacerse daño.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ánimo bajo\",\"estado\":\"afirmado\",\"cita\":\"Ánimo bajo leve por duelo\"},{\"nombre\":\"ideas de hacerse daño\",\"estado\":\"negado\",\"cita\":\"sin ideas de hacerse daño\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Síntoma de salud mental leve sin riesgo inmediato\",\"cita\":\"Ánimo bajo leve por duelo\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'Ánimo bajo leve por duelo' como 'Regular', pero el texto no presenta ningún signo de alarma que justifique esta clasificación, y la guía indica que un síntoma negado no cuenta como alarma. Sin embargo, la clasificación es correcta en este caso, pero se debe revisar si el 'ánimo bajo' por sí solo, aunque leve, debería llevar a una consideración de 'Preferente' si se interpreta como un síntoma que limita la vida diaria, aunque la guía lo considera 'Regular' en este contexto. No obstante, dado que la guía lo clasifica como 'Regular' y no hay signos de alarma, se considera correcto, pero se marca por precaución.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1210,
+  "tokens_salida": 184
+}

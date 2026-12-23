@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>No siente las piernas y tiene incontinencia de orina desde anoche.</texto>",
+  "contenido": "{\"motivo\": \"Pérdida de fuerza y incontinencia urinaria\", \"cita\": \"No siente las piernas y tiene incontinencia de orina desde anoche.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 48
+}

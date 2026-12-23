@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Temblor leve en las manos cuando toma mucho café, sin otros síntomas.</texto>",
+  "contenido": "{\"motivo\": \"Temblor leve en manos por consumo de cafeína\", \"cita\": \"Temblor leve en las manos cuando toma mucho café, sin otros síntomas.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 45
+}

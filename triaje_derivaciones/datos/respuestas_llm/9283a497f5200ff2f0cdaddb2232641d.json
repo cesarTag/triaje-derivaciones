@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Dificultad progresiva para tragar alimentos sólidos\",\n  \"cita\": \"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.\",\n  \"urgencia\": \"Preferente\"\n}",
+  "tokens_entrada": 627,
+  "tokens_salida": 55
+}

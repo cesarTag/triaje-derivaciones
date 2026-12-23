@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico\",\"estado\":\"negado\",\"cita\":\"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.\"},{\"nombre\":\"falta de aire\",\"estado\":\"afirmado\",\"cita\":\"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'falta de aire' está marcado como 'afirmado', pero el texto indica 'Sin dolor de pecho ni falta de aire', lo que significa que está negado.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'antecedente familiar', que es un hallazgo relevante que no ha sido capturado en ningún campo.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Regular' basándose en la ausencia de síntomas de alarma, pero el error principal es la interpretación de los síntomas negados, lo cual afecta la base de la clasificación.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1244,
+  "tokens_salida": 191
+}

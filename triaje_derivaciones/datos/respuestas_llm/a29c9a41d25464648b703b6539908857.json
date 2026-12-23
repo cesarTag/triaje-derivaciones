@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Ideas recurrentes sobre su trabajo que le generan estrés.</texto>",
+  "contenido": "{\n  \"motivo\": \"Estrés laboral con ideas recurrentes\",\n  \"cita\": \"Ideas recurrentes sobre su trabajo que le generan estrés.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 622,
+  "tokens_salida": 45
+}

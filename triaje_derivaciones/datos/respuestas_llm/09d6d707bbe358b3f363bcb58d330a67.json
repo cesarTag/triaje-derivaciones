@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Hemorroides con sangrado leve ocasional al defecar.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"sangrado\", \"estado\": \"afirmado\", \"cita\": \"sangrado leve ocasional al defecar\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Sangrado leve y ocasional sin alarma vital\", \"cita\": \"Hemorroides con sangrado leve ocasional al defecar.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2090,
+  "tokens_salida": 148
+}

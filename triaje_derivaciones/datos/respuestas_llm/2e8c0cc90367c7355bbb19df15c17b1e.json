@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Heces oscuras por tratamiento con hierro, sin otros síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"deposiciones negras\",\"estado\":\"afirmado\",\"cita\":\"Heces oscuras\"}],\"otros_hallazgos\":[{\"descripcion\":\"sin otros síntomas\",\"estado\":\"negado\",\"cita\":\"sin otros síntomas\",\"sistema\":\"otro\"}],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Hallazgo leve sin alarma, probablemente por causa conocida\",\"cita\":\"Heces oscuras por tratamiento con hierro\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Heces oscuras por tratamiento con hierro', lo cual implica la presencia de 'deposiciones negras' (hallazgo registrado) pero también el contexto de que es por un tratamiento conocido, lo cual no se refleja en la clasificación de riesgo.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica esto como 'Regular' basándose en que es un hallazgo leve y conocido. Sin embargo, la presencia de deposiciones negras, aunque atribuidas a hierro, sigue siendo un signo que requiere vigilancia y podría considerarse un hallazgo que, si no se confirma la causa, podría elevar el riesgo más allá de 'Regular' o al menos requerir una mención más cautelosa en la lectura de la guía.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1207,
+  "tokens_salida": 205
+}

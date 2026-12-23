@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor torácico opresivo\", \"estado\": \"afirmado\", \"cita\": \"Dolor en el pecho tipo peso, apretado\"}, {\"nombre\": \"vómitos\", \"estado\": \"afirmado\", \"cita\": \"ganas de vomitar\"}], \"otros_hallazgos\": [{\"descripcion\": \"sudor\", \"estado\": \"afirmado\", \"cita\": \"con sudor\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Dolor opresivo en pecho con síntomas de alarma\", \"cita\": \"Dolor en el pecho tipo peso, apretado\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2097,
+  "tokens_salida": 214
+}

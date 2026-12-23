@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Opresión en el pecho que se irradia al brazo izquierdo, con sudor frío.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor torácico opresivo\", \"estado\": \"afirmado\", \"cita\": \"Opresión en el pecho que se irradia al brazo izquierdo\"}, {\"nombre\": \"sudoración\", \"estado\": \"afirmado\", \"cita\": \"sudor frío\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"Cardiología\", \"lectura_de_la_guia\": {\"razon\": \"Dolor opresivo en pecho con irradiación, riesgo vital.\", \"cita\": \"Opresión en el pecho que se irradia al brazo izquierdo\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2096,
+  "tokens_salida": 193
+}

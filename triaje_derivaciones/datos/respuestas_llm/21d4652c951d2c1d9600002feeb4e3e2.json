@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Niega dolor torácico, sudoración o desmayos; consulta por cansancio.</texto>",
+  "contenido": "{\"motivo\": \"Cansancio sin síntomas de alarma\", \"cita\": \"Niega dolor torácico, sudoración o desmayos; consulta por cansancio.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 631,
+  "tokens_salida": 45
+}

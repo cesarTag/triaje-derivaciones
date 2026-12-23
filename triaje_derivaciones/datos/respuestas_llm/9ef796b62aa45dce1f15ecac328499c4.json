@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.</texto>",
+  "contenido": "{\"motivo\": \"Dolor de talón crónico\", \"cita\": \"Dolor de talón al caminar desde hace meses, sin otros síntomas\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 40
+}

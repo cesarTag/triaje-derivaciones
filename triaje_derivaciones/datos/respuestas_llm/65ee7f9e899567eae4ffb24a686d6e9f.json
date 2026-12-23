@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor abdominal súbito muy intenso con abdomen duro como tabla.</texto>",
+  "contenido": "{\n  \"motivo\": \"Dolor abdominal súbito e intenso con abdomen duro\",\n  \"cita\": \"Dolor abdominal súbito muy intenso con abdomen duro como tabla.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 54
+}

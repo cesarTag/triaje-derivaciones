@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"reflujo\", \"estado\": \"afirmado\", \"cita\": \"Reflujo ocasional\"}, {\"nombre\": \"vómitos\", \"estado\": \"negado\", \"cita\": \"sin vómitos ni baja de peso\"}, {\"nombre\": \"baja de peso\", \"estado\": \"negado\", \"cita\": \"sin vómitos ni baja de peso\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable con síntomas leves\", \"cita\": \"Reflujo ocasional que mejora con la dieta\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2096,
+  "tokens_salida": 200
+}

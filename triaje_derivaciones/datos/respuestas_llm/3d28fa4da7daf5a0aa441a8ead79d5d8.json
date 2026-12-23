@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Molestia leve de codo por trabajo con computador, mejora con reposo.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de codo\",\"estado\":\"negado\",\"cita\":\"Molestia leve de codo por trabajo con computador, mejora con reposo.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Molestia leve de codo por trabajo con computador, mejora con reposo.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'dolor de codo' está marcado como 'negado', pero el texto afirma 'Molestia leve de codo', lo cual es un hallazgo presente.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Molestia leve de codo por trabajo con computador', que debería registrarse como un hallazgo en lugar de solo 'dolor de codo' con estado negado.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Regular', pero el error principal es la interpretación del estado del hallazgo, ya que el dolor está presente y no negado.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1211,
+  "tokens_salida": 197
+}

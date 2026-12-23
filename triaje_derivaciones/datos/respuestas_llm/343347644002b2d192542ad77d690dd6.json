@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de hombro\",\"estado\":\"afirmado\",\"cita\":\"Dolor de hombro persistente\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"persiste o no mejora con tratamiento\",\"impacto_funcional\":true,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor persistente que limita la vida diaria sin riesgo inmediato\",\"cita\":\"Dolor de hombro persistente que limita el trabajo\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin mejoría tras seis semanas de kinesiología', lo cual implica un antecedente de tratamiento y su falta de éxito, lo cual debería considerarse en la evolución o en los hallazgos.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1211,
+  "tokens_salida": 82
+}

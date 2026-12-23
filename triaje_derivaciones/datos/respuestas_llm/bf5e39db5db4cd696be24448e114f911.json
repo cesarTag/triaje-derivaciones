@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"alta\",\"evolucion\":\"persiste o no mejora con tratamiento\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Hipertensión no controlada, requiere ajuste terapéutico.\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica la hipertensión no controlada con cifras de 170/100 como 'Preferente', pero dado que son cifras elevadas y no controladas a pesar de dos fármacos, esto podría considerarse un riesgo que requiere más atención que solo 'Preferente' si se interpreta como un riesgo de daño grave en días, aunque se mantiene 'Preferente' por no ser un riesgo vital inmediato.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1247,
+  "tokens_salida": 128
+}

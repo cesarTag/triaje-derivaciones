@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Erupción con picazón tras comer mariscos, sin fiebre ni hinchazón.</texto>",
+  "contenido": "{\"motivo\": \"Erupción con picazón tras comer mariscos\", \"cita\": \"Erupción con picazón tras comer mariscos, sin fiebre ni hinchazón.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 45
+}

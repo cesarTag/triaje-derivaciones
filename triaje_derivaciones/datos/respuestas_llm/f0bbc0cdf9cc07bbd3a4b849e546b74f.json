@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Herida superficial en la rodilla por caída, ya cicatrizando.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica correctamente como 'Regular', pero el hallazgo de 'Herida superficial en la rodilla' no es un signo de alarma que requiera una clasificación más alta, por lo que la lectura es correcta en este caso, pero se debe señalar que el hallazgo principal no está bien categorizado en los hallazgos.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"fractura\", \"estado\": \"antecedente\", \"cita\": \"Herida superficial en la rodilla por caída\"}], \"otros_hallazgos\": [{\"descripcion\": \"Herida superficial en la rodilla\", \"estado\": \"antecedente\", \"cita\": \"Herida superficial en la rodilla por caída\", \"sistema\": \"musculoesquelético\"}], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de herida cicatrizando sin alarma\", \"cita\": \"Herida superficial en la rodilla por caída\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2184,
+  "tokens_salida": 188
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control de dermatitis atópica estable con crema, sin brotes recientes.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control de dermatitis atópica estable\",\n  \"cita\": \"Control de dermatitis atópica estable con crema, sin brotes recientes.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 626,
+  "tokens_salida": 49
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.</texto>",
+  "contenido": "{\"motivo\": \"Dolor lumbar con pérdida de fuerza y control urinario\", \"cita\": \"Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 631,
+  "tokens_salida": 51
+}

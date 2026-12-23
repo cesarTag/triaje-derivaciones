@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Debilidad progresiva en ambas piernas con retención de orina.</texto>",
+  "contenido": "{\"motivo\": \"Debilidad progresiva en piernas y retención urinaria\", \"cita\": \"Debilidad progresiva en ambas piernas con retención de orina.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 44
+}

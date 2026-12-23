@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Evaluación de rinitis alérgica estacional; derivar a inmunología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"rinitis\",\"estado\":\"afirmado\",\"cita\":\"Evaluación de rinitis alérgica estacional\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"tamizaje o certificado\",\"especialidad_mencionada\":\"inmunología\",\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable, solicitud de tamizaje o certificado\",\"cita\":\"Evaluación de rinitis alérgica estacional\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'rinitis alérgica estacional', por lo que el hallazgo debería ser más específico que solo 'rinitis' y debería incluir el adjetivo 'alérgica' o 'estacional' si es relevante para el catálogo, aunque el catálogo solo tiene 'rinitis' en 'otro'. Se recomienda usar el nombre más específico disponible o el más completo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1201,
+  "tokens_salida": 116
+}

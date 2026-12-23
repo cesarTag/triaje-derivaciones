@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Hace planes para suicidarse, escribió una carta de despedida.</texto>",
+  "contenido": "{\n  \"motivo\": \"Ideación suicida con plan activo\",\n  \"cita\": \"Hace planes para suicidarse, escribió una carta de despedida.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 50
+}

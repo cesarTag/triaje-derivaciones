@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor irradiado a la pierna\",\"estado\":\"antecedente\",\"cita\":\"Dolor lumbar con irradiación a la pierna hace cinco semanas\"},{\"nombre\":\"dolor lumbar\",\"estado\":\"antecedente\",\"cita\":\"Dolor lumbar con irradiación a la pierna hace cinco semanas\"},{\"nombre\":\"pérdida de fuerza\",\"estado\":\"negado\",\"cita\":\"sin pérdida de fuerza\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor crónico estable, sin signos de alarma inmediatos.\",\"cita\":\"Dolor lumbar con irradiación a la pierna hace cinco semanas\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Dolor lumbar con irradiación a la pierna', y aunque se extraen 'dolor irradiado a la pierna' y 'dolor lumbar', el catálogo tiene 'dolor irradiado a la pierna' como un hallazgo específico que debería ser capturado, y el hallazgo 'dolor lumbar' también está presente. No obstante, la omisión más clara es que el texto describe un cuadro de dolor lumbar con irradiación, y el catálogo tiene 'dolor irradiado a la pierna' que cubre esto, pero se debería asegurar que el hallazgo principal se registre de forma más completa o que se reconozca la naturaleza del dolor.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1262,
+  "tokens_salida": 177
+}

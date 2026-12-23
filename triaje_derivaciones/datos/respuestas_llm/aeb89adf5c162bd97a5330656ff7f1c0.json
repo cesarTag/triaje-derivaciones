@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Incontinencia urinaria leve al toser desde hace años.</texto>",
+  "contenido": "{\"motivo\": \"Incontinencia urinaria leve al toser\", \"cita\": \"Incontinencia urinaria leve al toser desde hace años.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 40
+}

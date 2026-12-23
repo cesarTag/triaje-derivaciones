@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Refiere ideas de quitarse la vida con un plan definido para esta semana.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideación suicida con plan\",\"estado\":\"negado\",\"cita\":\"Refiere ideas de quitarse la vida con un plan definido para esta semana.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Refiere ideas de quitarse la vida con un plan definido para esta semana.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'ideación suicida con plan' está marcado como 'negado', pero el texto afirma explícitamente 'Refiere ideas de quitarse la vida con un plan definido para esta semana.', lo cual es una afirmación positiva.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Urgente' (por 'ideas de suicidio con plan'), pero la razón proporcionada ('según lo que el texto afirma ahora') es insuficiente. Además, el estado del hallazgo es incorrecto, lo que afecta la base de la lectura de la guía.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1211,
+  "tokens_salida": 176
+}

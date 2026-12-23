@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor de espalda después de jardinear, mejora con reposo.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor lumbar\",\"estado\":\"afirmado\",\"cita\":\"Dolor de espalda después de jardinear\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor lumbar leve que mejora con reposo\",\"cita\":\"Dolor de espalda después de jardinear, mejora con reposo.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Dolor de espalda', que debería mapearse al hallazgo 'dolor lumbar' en lugar de solo 'dolor de espalda' si se busca la especificidad del catálogo, aunque el hallazgo principal está bien capturado.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1198,
+  "tokens_salida": 88
+}

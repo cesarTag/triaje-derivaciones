@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.</texto>",
+  "contenido": "{\"motivo\": \"Hipertensión arterial no controlada\", \"cita\": \"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 638,
+  "tokens_salida": 53
+}

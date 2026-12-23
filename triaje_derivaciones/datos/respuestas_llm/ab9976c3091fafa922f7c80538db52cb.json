@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.</texto>",
+  "contenido": "{\"motivo\": \"Psoriasis extensa que afecta manos y trabajo\", \"cita\": \"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 46
+}

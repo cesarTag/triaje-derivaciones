@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fiebre baja y resfrío desde hace dos días.</texto>",
+  "contenido": "{\"motivo\": \"Fiebre baja y resfrío desde hace dos días\", \"cita\": \"Fiebre baja y resfrío desde hace dos días.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 43
+}

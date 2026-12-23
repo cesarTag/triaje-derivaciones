@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor precordial intenso hace una hora, con náuseas.</texto>",
+  "contenido": "{\"motivo\": \"Dolor precordial intenso con náuseas\", \"cita\": \"Dolor precordial intenso hace una hora, con náuseas.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 43
+}

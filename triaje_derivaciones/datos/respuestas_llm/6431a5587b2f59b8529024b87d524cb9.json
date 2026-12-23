@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fiebre de 40 grados con ampollas en la piel y llagas en la boca.</texto>",
+  "contenido": "{\"motivo\": \"Fiebre alta con ampollas y llagas orales\", \"cita\": \"Fiebre de 40 grados con ampollas en la piel y llagas en la boca.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 634,
+  "tokens_salida": 57
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Antecedente de hemorragia digestiva hace diez años, actualmente estable.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"deposiciones negras\",\"estado\":\"antecedente\",\"cita\":\"Antecedente de hemorragia digestiva hace diez años\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de antecedente estable sin síntomas de alarma\",\"cita\":\"Antecedente de hemorragia digestiva hace diez años\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'hemorragia digestiva', y aunque se extraen 'deposiciones negras' como antecedente, el hallazgo general de 'sangrado' o 'hemorragia digestiva' como concepto más amplio está omitido.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1203,
+  "tokens_salida": 87
+}

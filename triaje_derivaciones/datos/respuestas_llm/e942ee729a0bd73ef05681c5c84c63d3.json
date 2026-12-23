@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor abdominal súbito muy intenso con abdomen duro como tabla.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor abdominal\",\"estado\":\"afirmado\",\"cita\":\"Dolor abdominal súbito muy intenso\"},{\"nombre\":\"dolor\",\"estado\":\"afirmado\",\"cita\":\"Dolor abdominal súbito muy intenso\"}],\"otros_hallazgos\":[{\"descripcion\":\"abdomen duro como tabla\",\"estado\":\"afirmado\",\"cita\":\"con abdomen duro como tabla\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor abdominal súbito e intenso, requiere evaluación urgente.\",\"cita\":\"Dolor abdominal súbito muy intenso\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'abdomen duro como tabla', que es un signo clínico importante y debería estar listado en 'hallazgos' o 'otros_hallazgos' con un nombre más específico si existe en el catálogo, o al menos ser reconocido como un signo de alarma.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1241,
+  "tokens_salida": 94
+}

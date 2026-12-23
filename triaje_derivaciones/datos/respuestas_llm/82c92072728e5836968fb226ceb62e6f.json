@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Crisis de angustia cada semana con temor a salir de casa.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"crisis de angustia\",\"estado\":\"afirmado\",\"cita\":\"Crisis de angustia cada semana con temor a salir de casa.\"},{\"nombre\":\"temor a salir\",\"estado\":\"afirmado\",\"cita\":\"Crisis de angustia cada semana con temor a salir de casa.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Crisis de angustia cada semana con temor a salir de casa.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'temor a salir de casa' como un síntoma de alarma que, junto con 'crisis de angustia', debería elevar el riesgo más allá de 'Preferente' o al menos requerir una revisión más cuidadosa, ya que implica un compromiso funcional significativo. Sin embargo, el error más grave es que la guía no considera que la recurrencia semanal de la crisis de angustia y el temor a salir (agorafobia asociada) constituyen un riesgo que podría requerir una evaluación más alta de lo que sugiere 'Preferente' si se interpreta como limitación de la vida diaria sin riesgo inmediato.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1229,
+  "tokens_salida": 168
+}

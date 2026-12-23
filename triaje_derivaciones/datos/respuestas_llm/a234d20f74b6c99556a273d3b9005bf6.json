@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Palpitaciones con la ansiedad, holter normal.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica 'Palpitaciones con la ansiedad' como 'Regular', pero el texto solo menciona 'Palpitaciones con la ansiedad' y un holter normal. No hay signos de riesgo vital o daño grave en pocas horas o días que justifiquen una clasificación más alta, pero tampoco hay nada que lo haga 'Regular' si se considera que es un síntoma leve y controlado por la ansiedad. Sin embargo, el error más claro es que la guía no debe subestimar el riesgo; si bien no es urgente, la clasificación 'Regular' es aceptable aquí, pero se debe revisar si el hallazgo de palpitaciones por sí solo, aunque asociado a ansiedad, debería llevar a una consideración más profunda que solo 'Regular' si no se especifica el contexto de la consulta. No obstante, siguiendo estrictamente la guía, la clasificación parece correcta dado que no hay alarma vital.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"Palpitaciones con la ansiedad\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Palpitaciones asociadas a ansiedad, sin riesgo vital inmediato.\", \"cita\": \"Palpitaciones con la ansiedad\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2293,
+  "tokens_salida": 144
+}

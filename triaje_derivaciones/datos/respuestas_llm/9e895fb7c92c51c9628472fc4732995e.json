@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Evaluación de rinitis alérgica estacional; derivar a inmunología.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"rinitis\", \"estado\": \"afirmado\", \"cita\": \"rinitis alérgica estacional\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"tamizaje o certificado\", \"especialidad_mencionada\": \"inmunología\", \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable, solicitud de especialidad\", \"cita\": \"Evaluación de rinitis alérgica estacional; derivar a inmunología.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2221,
+  "tokens_salida": 155
+}

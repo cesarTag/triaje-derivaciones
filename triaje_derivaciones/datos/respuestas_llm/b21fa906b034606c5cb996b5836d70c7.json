@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dificultad para tragar\",\"estado\":\"afirmado\",\"cita\":\"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dificultad progresiva para tragar alimentos sólidos', que corresponde al hallazgo 'dificultad progresiva para tragar' en el catálogo, pero la extracción solo lo registra como 'dificultad para tragar' sin especificar la progresión o el tipo de alimento, lo cual es menos específico que lo indicado en el texto.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1212,
+  "tokens_salida": 113
+}

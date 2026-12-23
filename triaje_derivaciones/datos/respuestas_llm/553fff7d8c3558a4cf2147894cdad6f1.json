@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.</texto>",
+  "contenido": "{\"motivo\": \"Dolor torácico opresivo con síntomas asociados\", \"cita\": \"dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 638,
+  "tokens_salida": 57
+}

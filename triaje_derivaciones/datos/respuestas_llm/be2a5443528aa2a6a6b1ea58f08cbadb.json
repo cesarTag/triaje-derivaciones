@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.</texto>",
+  "contenido": "{\"motivo\": \"Control anual de hipertensión bien controlada\", \"cita\": \"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 631,
+  "tokens_salida": 46
+}

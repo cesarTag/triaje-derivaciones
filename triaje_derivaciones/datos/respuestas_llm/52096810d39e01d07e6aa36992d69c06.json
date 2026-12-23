@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Expresa deseos de morir y desde esta semana no sale de su pieza.</texto>",
+  "contenido": "{\n  \"motivo\": \"Ideación suicida y aislamiento social\",\n  \"cita\": \"Expresa deseos de morir y desde esta semana no sale de su pieza.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 626,
+  "tokens_salida": 51
+}

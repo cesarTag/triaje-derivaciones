@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Herida superficial en la rodilla por caída, ya cicatrizando.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"fractura\",\"estado\":\"antecedente\",\"cita\":\"Herida superficial en la rodilla por caída\"}],\"otros_hallazgos\":[{\"descripcion\":\"Herida superficial en la rodilla\",\"estado\":\"antecedente\",\"cita\":\"Herida superficial en la rodilla por caída\",\"sistema\":\"musculoesquelético\"}],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de herida cicatrizando sin alarma\",\"cita\":\"Herida superficial en la rodilla por caída\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Herida superficial en la rodilla', que debería registrarse como un hallazgo en el catálogo de musculoesquelético o como un hallazgo general, en lugar de solo como 'otros_hallazgos' sin un nombre específico del catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1226,
+  "tokens_salida": 93
+}

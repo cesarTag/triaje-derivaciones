@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Molestia leve de codo por trabajo con computador, mejora con reposo.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de codo\",\"estado\":\"afirmado\",\"cita\":\"Molestia leve de codo\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Molestia leve que mejora con reposo, sin alarma\",\"cita\":\"Molestia leve de codo por trabajo con computador, mejora con reposo.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Molestia leve de codo por trabajo con computador', y aunque se extrae 'dolor de codo', se omite la causa o el contexto de 'por trabajo con computador' que es relevante para el diagnóstico o la consideración de la especialidad.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1208,
+  "tokens_salida": 95
+}

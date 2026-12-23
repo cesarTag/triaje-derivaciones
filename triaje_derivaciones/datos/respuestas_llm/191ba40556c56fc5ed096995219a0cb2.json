@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Vómitos por mareo en el auto durante un viaje.</texto>",
+  "contenido": "{\"motivo\": \"Vómitos por mareo en el auto\", \"cita\": \"Vómitos por mareo en el auto durante un viaje.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 42
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"soplo cardíaco\",\"estado\":\"afirmado\",\"cita\":\"Soplo cardíaco nuevo\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"empeora o cambia\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"Cardiología\",\"lectura_de_la_guia\":{\"razon\":\"Soplo cardíaco nuevo requiere evaluación especializada, aunque asintomático.\",\"cita\":\"Soplo cardíaco nuevo en el control\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica el soplo cardíaco nuevo, aunque asintomático, como 'Preferente'. Dado que es un hallazgo nuevo que requiere evaluación especializada, pero no cumple criterios de riesgo vital o daño grave en horas o días, la clasificación 'Preferente' es adecuada según la guía, pero el texto no indica que el soplo sea un síntoma de alarma, por lo que la clasificación es correcta en este caso. Sin embargo, si se interpreta que cualquier hallazgo nuevo debe ser más alto, se podría objetar, pero siguiendo la guía, 'Preferente' es aceptable para un hallazgo de control sin síntomas de alarma.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1204,
+  "tokens_salida": 173
+}

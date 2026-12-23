@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Palpitaciones con la ansiedad, holter normal.</texto>",
+  "contenido": "{\"motivo\": \"Palpitaciones asociadas a ansiedad\", \"cita\": \"Palpitaciones con la ansiedad, holter normal.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 622,
+  "tokens_salida": 36
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Tuvo pensamientos suicidas en la adolescencia; hoy estable y sin ideas actuales.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideación suicida\",\"estado\":\"antecedente\",\"cita\":\"Tuvo pensamientos suicidas en la adolescencia\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable sin riesgo actual\",\"cita\":\"hoy estable y sin ideas actuales\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'ideación suicida' está marcado como 'antecedente', pero el texto también menciona 'sin ideas actuales', lo cual es correcto, pero el hallazgo en sí mismo debería reflejar la ausencia de riesgo actual si se quiere ser más preciso, o al menos no debería ser un hallazgo activo si el estado es 'estable'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1194,
+  "tokens_salida": 108
+}

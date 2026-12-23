@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control de presión arterial bien controlada.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"Control de presión arterial bien controlada\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición conocida, sin alarma\",\"cita\":\"Control de presión arterial bien controlada\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Control de presión arterial bien controlada', lo cual implica la presencia de hipertensión controlada, pero solo se registra el nombre 'hipertensión' sin especificar el estado de control o la naturaleza del hallazgo en el catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1179,
+  "tokens_salida": 88
+}

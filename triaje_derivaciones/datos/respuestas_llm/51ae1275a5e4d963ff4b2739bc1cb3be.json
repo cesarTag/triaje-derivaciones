@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Ansiedad por exámenes, duerme bien.</texto>",
+  "contenido": "{\"motivo\": \"Ansiedad por exámenes\", \"cita\": \"Ansiedad por exámenes\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 620,
+  "tokens_salida": 27
+}

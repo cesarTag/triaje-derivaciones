@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Se cayó desmayado y dice que sentía el corazón a mil.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"desmayo\",\"estado\":\"afirmado\",\"cita\":\"Se cayó desmayado\"},{\"nombre\":\"palpitaciones\",\"estado\":\"afirmado\",\"cita\":\"sentía el corazón a mil\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"cardiovascular\",\"lectura_de_la_guia\":{\"razon\":\"Desmayo y palpitaciones sugieren riesgo vital en horas.\",\"cita\":\"Se cayó desmayado y dice que sentía el corazón a mil.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sentía el corazón a mil', lo cual se mapea mejor como 'palpitaciones' (catálogo cardiovascular), pero la extracción solo lo lista como 'palpitaciones' sin especificar la naturaleza de la sensación, lo cual es aceptable, pero se debe asegurar que no se omita el concepto de palpitaciones en sí mismo si no se captura bien la cita.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1222,
+  "tokens_salida": 117
+}

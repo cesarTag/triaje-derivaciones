@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dice que piensa en quitarse la vida casi todos los días.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideación suicida\",\"estado\":\"afirmado\",\"cita\":\"piensa en quitarse la vida casi todos los días\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Ideación suicida actual requiere valoración inmediata por riesgo.\",\"cita\":\"piensa en quitarse la vida casi todos los días\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía establece que 'ideas de suicidio con plan' es un criterio de 'Urgente'. Aunque el texto indica ideación suicida frecuente ('piensa en quitarse la vida casi todos los días'), no especifica un plan, por lo que la clasificación de 'Urgente' podría ser prematura sin más información, aunque se mantiene por el riesgo evidente. Sin embargo, el error más grave es que la guía no considera la frecuencia como un factor de riesgo por sí mismo, sino la presencia de un plan o riesgo vital inminente. No obstante, dado el contenido, se mantiene la urgencia, pero se señala que la justificación es incompleta.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1202,
+  "tokens_salida": 178
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>sudor excesivo, temblores, insomnio, con pensamientos suicidas.</texto>",
+  "contenido": "{\"motivo\": \"Pensamientos suicidas y síntomas de ansiedad\", \"cita\": \"sudor excesivo, temblores, insomnio, con pensamientos suicidas.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 46
+}

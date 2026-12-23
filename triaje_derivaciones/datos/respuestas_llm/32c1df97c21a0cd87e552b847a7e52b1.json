@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor intenso en la pantorrilla hinchada y falta de aire repentina.</texto>",
+  "contenido": "{\"motivo\": \"Dolor intenso en pantorrilla, hinchazón y falta de aire\", \"cita\": \"Dolor intenso en la pantorrilla hinchada y falta de aire repentina.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 51
+}

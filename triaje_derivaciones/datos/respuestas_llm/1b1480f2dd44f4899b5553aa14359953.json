@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>No tiene ideas de hacerse daño, consulta por insomnio.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideas de hacerse daño\", \"estado\": \"negado\", \"cita\": \"No tiene ideas de hacerse daño\"}, {\"nombre\": \"insomnio\", \"estado\": \"afirmado\", \"cita\": \"consulta por insomnio\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Consulta por insomnio, condición estable sin alarma\", \"cita\": \"consulta por insomnio\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2089,
+  "tokens_salida": 170
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.</texto>",
+  "contenido": "{\"motivo\": \"Deposiciones negras y mareos desde hace dos días\", \"cita\": \"Deposiciones negras y mareos desde hace dos días\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 41
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Tuvo pensamientos suicidas en la adolescencia; hoy estable y sin ideas actuales.</texto>",
+  "contenido": "{\"motivo\": \"Antecedente de ideación suicida sin riesgo actual\", \"cita\": \"Tuvo pensamientos suicidas en la adolescencia; hoy estable y sin ideas actuales.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 46
+}

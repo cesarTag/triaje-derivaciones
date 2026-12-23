@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.</texto>",
+  "contenido": "{\"motivo\": \"Mareos y pérdida auditiva progresiva\", \"cita\": \"Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 639,
+  "tokens_salida": 46
+}

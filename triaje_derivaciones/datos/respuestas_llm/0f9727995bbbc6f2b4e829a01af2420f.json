@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"colesterol elevado\",\"estado\":\"afirmado\",\"cita\":\"Control anual de colesterol elevado\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"medicina interna\",\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición conocida sin alarma\",\"cita\":\"Control anual de colesterol elevado\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin síntomas', lo cual es un hallazgo relevante que debería registrarse, aunque sea para confirmar la ausencia de síntomas.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1183,
+  "tokens_salida": 66
+}

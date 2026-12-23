@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Antecedente de intento suicida hace quince años, hoy en control estable.</texto>",
+  "contenido": "{\"motivo\": \"Control de antecedente de intento suicida\", \"cita\": \"Antecedente de intento suicida hace quince años, hoy en control estable.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 42
+}

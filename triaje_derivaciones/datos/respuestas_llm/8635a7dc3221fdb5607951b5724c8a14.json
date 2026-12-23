@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Aftas en la boca recurrentes, sin fiebre.</texto>",
+  "contenido": "{\"motivo\": \"Aftas en boca recurrentes\", \"cita\": \"Aftas en la boca recurrentes, sin fiebre.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 623,
+  "tokens_salida": 37
+}

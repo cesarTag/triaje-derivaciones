@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Hormigueo en las manos al despertar.</texto>",
+  "contenido": "{\"motivo\": \"Hormigueo en manos al despertar\", \"cita\": \"Hormigueo en las manos al despertar.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 621,
+  "tokens_salida": 36
+}

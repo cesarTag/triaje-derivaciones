@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Melena desde hace dos días con palidez.</texto>",
+  "contenido": "{\"motivo\": \"Melena desde hace dos días con palidez\", \"cita\": \"Melena desde hace dos días con palidez.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 621,
+  "tokens_salida": 39
+}

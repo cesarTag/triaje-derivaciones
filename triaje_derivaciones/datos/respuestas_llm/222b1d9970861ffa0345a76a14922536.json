@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>No puede mover bien las piernas y se orina sin darse cuenta desde ayer.</texto>",
+  "contenido": "{\"motivo\": \"Dificultad para mover piernas y incontinencia urinaria\", \"cita\": \"No puede mover bien las piernas y se orina sin darse cuenta desde ayer.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 49
+}

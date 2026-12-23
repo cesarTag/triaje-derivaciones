@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"soplo cardíaco\", \"estado\": \"afirmado\", \"cita\": \"Soplo cardíaco nuevo\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"negado\", \"cita\": \"sin síntomas\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"empeora o cambia\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"Cardiología\", \"lectura_de_la_guia\": {\"razon\": \"Control de hallazgo estable sin síntomas de alarma\", \"cita\": \"Soplo cardíaco nuevo en el control\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2094,
+  "tokens_salida": 170
+}

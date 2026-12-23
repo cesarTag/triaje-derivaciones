@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"zumbido de oído\",\"estado\":\"afirmado\",\"cita\":\"zumbido en el oído izquierdo\"},{\"nombre\":\"pérdida de audición\",\"estado\":\"afirmado\",\"cita\":\"pérdida progresiva de la audición\"}],\"otros_hallazgos\":[{\"descripcion\":\"mareos\",\"estado\":\"afirmado\",\"cita\":\"Mareos\",\"sistema\":\"otro\"}],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"empeora o cambia\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"otorrinolaringología\",\"lectura_de_la_guia\":{\"razon\":\"Síntomas auditivos progresivos que requieren valoración especializada\",\"cita\":\"Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'mareos' que debería estar en el catálogo de hallazgos o en 'otros_hallazgos' con un nombre más específico si es posible, aunque se ha capturado en 'otros_hallazgos'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1274,
+  "tokens_salida": 86
+}

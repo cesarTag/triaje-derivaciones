@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Mareo ocasional al estar mucho tiempo de pie.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"mareos\", \"estado\": \"afirmado\", \"cita\": \"Mareo ocasional al estar mucho tiempo de pie.\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntoma leve sin riesgo vital inmediato\", \"cita\": \"Mareo ocasional al estar mucho tiempo de pie.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2087,
+  "tokens_salida": 146
+}

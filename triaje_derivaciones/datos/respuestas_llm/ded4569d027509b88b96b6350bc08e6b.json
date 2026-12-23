@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"hipertensión\", \"estado\": \"afirmado\", \"cita\": \"Control anual de paciente con hipertensión bien controlada\"}, {\"nombre\": \"dolor torácico\", \"estado\": \"negado\", \"cita\": \"sin dolor torácico\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"negado\", \"cita\": \"ni palpitaciones\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control estable de condición crónica sin alarma\", \"cita\": \"Control anual de paciente con hipertensión bien controlada\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2096,
+  "tokens_salida": 195
+}

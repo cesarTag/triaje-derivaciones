@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Antecedente de intento suicida hace quince años, hoy en control estable.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideación suicida\", \"estado\": \"antecedente\", \"cita\": \"Antecedente de intento suicida hace quince años\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable sin síntomas de alarma\", \"cita\": \"hoy en control estable\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2092,
+  "tokens_salida": 147
+}

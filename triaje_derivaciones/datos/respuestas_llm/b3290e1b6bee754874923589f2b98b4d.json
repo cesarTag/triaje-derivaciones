@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control anual de colesterol elevado\",\n  \"cita\": \"Control anual de colesterol elevado, sin síntomas\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 626,
+  "tokens_salida": 41
+}

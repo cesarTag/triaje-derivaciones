@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Erupción con picazón tras comer mariscos, sin fiebre ni hinchazón.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"erupción\",\"estado\":\"afirmado\",\"cita\":\"Erupción con picazón tras comer mariscos\"}],\"otros_hallazgos\":[{\"descripcion\":\"picazón\",\"estado\":\"afirmado\",\"cita\":\"Erupción con picazón tras comer mariscos\",\"sistema\":\"piel\"}],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Erupción por ingesta puede limitar vida diaria, sin riesgo vital inmediato\",\"cita\":\"Erupción con picazón tras comer mariscos\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'picazón' que debería estar listado en 'hallazgos' o 'otros_hallazgos' con un nombre más específico si está en el catálogo, o al menos ser reconocido como un síntoma clave.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'Erupción extensa con fiebre y ampollas en mucosas' como 'Urgente'. Aunque el texto no cumple con todos los criterios, la presencia de una erupción asociada a una ingesta (alérgica) y la omisión de la fiebre/hinchazón (que son negados) no justifica automáticamente 'Preferente' si se considera el potencial de reacción alérgica grave, aunque el error más claro es que la guía no se ha aplicado correctamente al no considerar la naturaleza de la reacción.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1230,
+  "tokens_salida": 222
+}

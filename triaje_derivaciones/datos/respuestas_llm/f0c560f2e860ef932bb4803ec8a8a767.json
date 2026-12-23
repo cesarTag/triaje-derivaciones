@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Paciente [NOMBRE], se desmayó en la calle y refiere el corazón muy acelerado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"desmayo\",\"estado\":\"afirmado\",\"cita\":\"se desmayó\"},{\"nombre\":\"palpitaciones\",\"estado\":\"afirmado\",\"cita\":\"refiere el corazón muy acelerado\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"Cardiología\",\"lectura_de_la_guia\":{\"razon\":\"Desmayo y palpitaciones sugieren riesgo vital en horas.\",\"cita\":\"se desmayó en la calle y refiere el corazón muy acelerado\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica como 'Urgente' basándose en 'desmayo' y 'palpitaciones'. El texto menciona 'se desmayó' y 'refiere el corazón muy acelerado', lo cual se mapea a 'desmayo' y 'palpitaciones' (cardiovascular). Según la guía, 'desmayo con palpitaciones' es un signo de riesgo vital en pocas horas o días, por lo que la clasificación 'Urgente' es correcta en este caso específico, pero la razón dada en la extracción es demasiado general y no cita el criterio exacto de la guía ('desmayo con palpitaciones'). Sin embargo, dado que la clasificación es correcta según el ejemplo de la guía, no se marca como error grave, pero se señala la imprecisión en la justificación.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1226,
+  "tokens_salida": 209
+}

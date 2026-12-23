@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor torácico al presionar las costillas tras un golpe, leve.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico\",\"estado\":\"afirmado\",\"cita\":\"Dolor torácico al presionar las costillas tras un golpe\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor torácico leve tras golpe, sin alarma vital\",\"cita\":\"Dolor torácico al presionar las costillas tras un golpe, leve\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"nombre poco específico\",\n      \"detalle\": \"El texto menciona 'Dolor torácico al presionar las costillas tras un golpe', lo cual es más específico que solo 'dolor torácico' y debería reflejar la naturaleza del dolor (posiblemente relacionado con trauma/musculoesquelético) o al menos ser más específico en la descripción del hallazgo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1210,
+  "tokens_salida": 107
+}

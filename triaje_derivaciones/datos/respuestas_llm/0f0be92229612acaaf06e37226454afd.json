@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Esguince leve de tobillo, camina sin problemas.</texto>",
+  "contenido": "{\"motivo\": \"Esguince leve de tobillo\", \"cita\": \"Esguince leve de tobillo, camina sin problemas.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 38
+}

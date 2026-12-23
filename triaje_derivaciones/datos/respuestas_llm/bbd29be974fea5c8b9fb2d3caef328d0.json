@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dice que piensa en quitarse la vida casi todos los días.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideación suicida\",\"estado\":\"afirmado\",\"cita\":\"piensa en quitarse la vida casi todos los días\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Ideación suicida actual por riesgo evidente, aunque sin plan.\",\"cita\":\"piensa en quitarse la vida casi todos los días\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica como 'Urgente' si hay 'ideas de suicidio con plan'. Aunque el texto indica ideación suicida frecuente, no menciona un plan específico, por lo que la clasificación debería ser revisada o ajustada según la gravedad del riesgo sin plan.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1204,
+  "tokens_salida": 97
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Reacción alérgica con hinchazón de la lengua y dificultad para tragar saliva.</texto>",
+  "contenido": "{\"motivo\": \"Reacción alérgica con hinchazón de lengua y dificultad para tragar\", \"cita\": \"Reacción alérgica con hinchazón de la lengua y dificultad para tragar saliva.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 53
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Insomnio y sudor excesivo por estrés laboral, sin ideas de hacerse daño.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica correctamente como 'Regular' basándose en la descripción, pero el texto menciona 'sudor excesivo' que, si se interpreta como sudoración significativa asociada a estrés, podría requerir una revisión más detallada, aunque la clasificación 'Regular' no es estrictamente incorrecta si se considera que no hay signos de alarma vitales. Sin embargo, el error más claro es la omisión de la clasificación de 'sudoración' en el catálogo.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"insomnio\", \"estado\": \"afirmado\", \"cita\": \"Insomnio\"}, {\"nombre\": \"depresión\", \"estado\": \"afirmado\", \"cita\": \"estrés laboral\"}], \"otros_hallazgos\": [{\"descripcion\": \"sudor excesivo\", \"estado\": \"afirmado\", \"cita\": \"sudor excesivo\", \"sistema\": \"otro\"}], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntomas leves sin riesgo vital inmediato o alarma\", \"cita\": \"Insomnio y sudor excesivo por estrés laboral\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2215,
+  "tokens_salida": 199
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Paciente [NOMBRE], se desmayó en la calle y refiere el corazón muy acelerado.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía establece que 'desmayo con palpitaciones' es un signo de riesgo vital o de daño grave en pocas horas o días, lo que justifica 'Urgente'. Sin embargo, la extracción no menciona explícitamente la conexión entre el desmayo y las palpitaciones en la cita, sino que las presenta como dos eventos separados ('se desmayó' y 'refiere el corazón muy acelerado'). Aunque la inferencia es correcta, la lectura de la guía debe basarse en la evidencia textual más directa. No obstante, dado que la combinación es un criterio claro, y no hay un error más grave, se mantiene la clasificación, pero se señala la dependencia de la inferencia.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"desmayo\", \"estado\": \"afirmado\", \"cita\": \"se desmayó\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"refiere el corazón muy acelerado\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"Cardiología\", \"lectura_de_la_guia\": {\"razon\": \"Desmayo y palpitaciones sugieren riesgo vital en horas.\", \"cita\": \"se desmayó en la calle y refiere el corazón muy acelerado\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2263,
+  "tokens_salida": 182
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Fractura expuesta de tibia operada hace dos años, control con buena movilidad.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"fractura expuesta\", \"estado\": \"antecedente\", \"cita\": \"Fractura expuesta de tibia operada hace dos años\"}], \"otros_hallazgos\": [], \"agudeza\": \"semanas\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de antecedente estable sin alarma\", \"cita\": \"control con buena movilidad\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2093,
+  "tokens_salida": 145
+}

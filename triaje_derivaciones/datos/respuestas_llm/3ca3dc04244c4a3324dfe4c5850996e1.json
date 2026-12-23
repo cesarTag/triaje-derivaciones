@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dice que piensa en quitarse la vida casi todos los días.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideación suicida\", \"estado\": \"afirmado\", \"cita\": \"piensa en quitarse la vida casi todos los días\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Ideación suicida actual requiere valoración inmediata por riesgo.\", \"cita\": \"piensa en quitarse la vida casi todos los días\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2089,
+  "tokens_salida": 158
+}

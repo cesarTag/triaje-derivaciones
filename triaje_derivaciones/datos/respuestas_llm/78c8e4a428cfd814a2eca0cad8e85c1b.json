@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control de dermatitis atópica estable con crema, sin brotes recientes.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dermatitis\",\"estado\":\"negado\",\"cita\":\"Control de dermatitis atópica estable con crema, sin brotes recientes.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Control de dermatitis atópica estable con crema, sin brotes recientes.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'dermatitis' está marcado como 'negado', pero el texto afirma 'Control de dermatitis atópica estable', lo que implica la presencia y manejo de la condición, no su negación.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dermatitis atópica', que debería ser registrado en el catálogo de hallazgos (piel) o al menos ser más específico que solo 'dermatitis'.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Regular', pero la razón dada ('según lo que el texto afirma ahora') es insuficiente. Aunque el texto describe un control estable, la guía debe basarse en la naturaleza de la condición (dermatitis atópica) y su manejo, no solo en la frase de resumen.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1203,
+  "tokens_salida": 233
+}

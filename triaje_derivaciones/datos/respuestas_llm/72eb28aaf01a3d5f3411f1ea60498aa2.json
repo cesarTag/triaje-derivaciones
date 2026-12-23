@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Certificado para actividad física, sin síntomas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Certificado para actividad física\",\n  \"cita\": \"Certificado para actividad física, sin síntomas.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 620,
+  "tokens_salida": 41
+}

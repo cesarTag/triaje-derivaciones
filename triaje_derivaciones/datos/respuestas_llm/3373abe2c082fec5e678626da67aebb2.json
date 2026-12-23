@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Lesiones en la piel que se desprenden, fiebre y ojos rojos.</texto>",
+  "contenido": "{\"motivo\": \"Lesiones cutáneas, fiebre y conjuntivitis\", \"cita\": \"Lesiones en la piel que se desprenden, fiebre y ojos rojos.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 45
+}

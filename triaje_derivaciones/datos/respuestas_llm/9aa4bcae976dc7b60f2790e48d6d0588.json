@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Vómitos con sangre y dolor abdominal intenso desde anoche.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"vómitos con sangre\",\"estado\":\"negado\",\"cita\":\"Vómitos con sangre y dolor abdominal intenso desde anoche.\"},{\"nombre\":\"dolor abdominal\",\"estado\":\"afirmado\",\"cita\":\"Vómitos con sangre y dolor abdominal intenso desde anoche.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Vómitos con sangre y dolor abdominal intenso desde anoche.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'vómitos con sangre' está marcado como 'negado', pero el texto lo afirma ('Vómitos con sangre y dolor abdominal intenso desde anoche.').\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dolor abdominal intenso', y aunque se extrae 'dolor abdominal', la intensidad ('intenso') es un detalle relevante que debería considerarse o al menos no omitirse si se está analizando la gravedad.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Urgente' debido a 'vómitos con sangre' (sangrado digestivo), pero la justificación de la urgencia debe basarse en la afirmación de los síntomas, no solo en la mención de la cita general.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1234,
+  "tokens_salida": 230
+}

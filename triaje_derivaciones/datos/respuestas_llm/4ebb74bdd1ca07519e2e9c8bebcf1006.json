@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.</texto>",
+  "contenido": "{\"motivo\": \"Palpitaciones frecuentes sin desmayos\", \"cita\": \"Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 633,
+  "tokens_salida": 49
+}

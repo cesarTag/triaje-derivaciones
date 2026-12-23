@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.</texto>",
+  "contenido": "{\"motivo\": \"Dolor abdominal recurrente y baja de peso\", \"cita\": \"Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 632,
+  "tokens_salida": 49
+}

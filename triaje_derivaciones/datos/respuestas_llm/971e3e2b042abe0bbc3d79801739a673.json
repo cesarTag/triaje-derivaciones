@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.</texto>",
+  "contenido": "{\"motivo\": \"Dolor torácico opresivo con síntomas asociados\", \"cita\": \"Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 632,
+  "tokens_salida": 52
+}

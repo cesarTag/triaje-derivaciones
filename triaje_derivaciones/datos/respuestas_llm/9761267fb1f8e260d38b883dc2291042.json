@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Solicita certificado de aptitud para actividad física, sin síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"síntomas\",\"estado\":\"afirmado\",\"cita\":\"Solicita certificado de aptitud para actividad física, sin síntomas.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Solicita certificado de aptitud para actividad física, sin síntomas.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'síntomas' está marcado como 'afirmado', pero el texto indica explícitamente 'sin síntomas', lo que implica que no hay síntomas presentes.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente la solicitud de certificado de aptitud como 'Regular', pero la razón dada ('según lo que el texto afirma ahora') es insuficiente. El texto describe una consulta de control o tamizaje, lo cual es consistente con 'Regular', pero la justificación debe basarse en la naturaleza de la solicitud (certificado de aptitud).\"\n    }\n  ]\n}",
+  "tokens_entrada": 1198,
+  "tokens_salida": 171
+}

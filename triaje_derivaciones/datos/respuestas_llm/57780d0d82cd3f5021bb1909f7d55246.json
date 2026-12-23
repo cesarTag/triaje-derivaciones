@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control de colon irritable estable, sin sangrado.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control de colon irritable estable\",\n  \"cita\": \"Control de colon irritable estable, sin sangrado.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 621,
+  "tokens_salida": 42
+}

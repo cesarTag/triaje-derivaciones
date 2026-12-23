@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Intento de suicidio ayer con pastillas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Intento de suicidio previo\",\n  \"cita\": \"Intento de suicidio ayer con pastillas.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 621,
+  "tokens_salida": 45
+}

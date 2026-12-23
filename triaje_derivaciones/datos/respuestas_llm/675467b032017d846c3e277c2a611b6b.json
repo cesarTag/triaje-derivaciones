@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control de depresión estable con tratamiento, sin cambios recientes.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control de depresión estable con tratamiento\",\n  \"cita\": \"Control de depresión estable con tratamiento, sin cambios recientes.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 622,
+  "tokens_salida": 44
+}

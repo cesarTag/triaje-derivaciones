@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Palpitaciones ocasionales al tomar café, electrocardiograma normal.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica 'Palpitaciones ocasionales al tomar café' como 'Regular', pero el texto no indica un riesgo vital o de daño grave en pocas horas o días, por lo que la clasificación es correcta según la guía, pero se debe revisar si el texto implica algo más. Sin embargo, dado que el texto es muy benigno y la guía lo clasifica como Regular, no hay un error grave de subestimación evidente basado en la guía proporcionada.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"Palpitaciones ocasionales al tomar café\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Palpitaciones ocasionales sin signos de alarma ni limitación grave.\", \"cita\": \"Palpitaciones ocasionales al tomar café\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2209,
+  "tokens_salida": 148
+}

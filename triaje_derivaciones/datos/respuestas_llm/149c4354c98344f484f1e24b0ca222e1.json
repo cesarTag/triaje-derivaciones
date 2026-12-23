@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.</texto>",
+  "contenido": "{\n  \"motivo\": \"Fractura expuesta de tibia tras caída\",\n  \"cita\": \"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 629,
+  "tokens_salida": 55
+}

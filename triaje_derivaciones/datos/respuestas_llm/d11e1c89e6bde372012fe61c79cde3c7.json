@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Pérdida de fuerza en ambas piernas y no logra retener las deposiciones.</texto>",
+  "contenido": "{\"motivo\": \"Pérdida de fuerza y compromiso esfinteriano\", \"cita\": \"Pérdida de fuerza en ambas piernas y no logra retener las deposiciones.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 49
+}

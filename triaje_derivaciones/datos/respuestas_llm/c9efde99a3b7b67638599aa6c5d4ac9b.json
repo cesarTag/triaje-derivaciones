@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Vómitos con sangre y dolor abdominal intenso desde anoche.</texto>",
+  "contenido": "{\n  \"motivo\": \"Vómitos con sangre y dolor abdominal intenso\",\n  \"cita\": \"Vómitos con sangre y dolor abdominal intenso desde anoche.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 53
+}

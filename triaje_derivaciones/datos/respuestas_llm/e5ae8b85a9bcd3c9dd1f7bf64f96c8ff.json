@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Vómitos aislados por una comida en mal estado, ya sin síntomas.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica como 'Regular' un síntoma que ya no está presente y que es leve (vómitos aislados por comida en mal estado), lo cual es correcto, pero la razón dada ('Síntoma pasado y sin síntomas activos, sin alarma') es demasiado general y no aborda la naturaleza de la condición. No obstante, el error más grave es la clasificación de la urgencia, que es correcta en este caso, pero se debe revisar si el texto implica algún riesgo que justifique una categoría diferente. Dado que el texto indica 'ya sin síntomas', la clasificación 'Regular' es apropiada, por lo que no se marca un error grave de lectura de la guía.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"vómitos\", \"estado\": \"antecedente\", \"cita\": \"Vómitos aislados por una comida en mal estado\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntoma pasado y sin síntomas activos, sin alarma\", \"cita\": \"Vómitos aislados por una comida en mal estado\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2259,
+  "tokens_salida": 156
+}

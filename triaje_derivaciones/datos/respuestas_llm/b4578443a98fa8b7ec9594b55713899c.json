@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Sangrado abundante por el recto con mareo.</texto>",
+  "contenido": "{\"motivo\": \"Sangrado rectal abundante con mareo\", \"cita\": \"Sangrado abundante por el recto con mareo.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 621,
+  "tokens_salida": 37
+}

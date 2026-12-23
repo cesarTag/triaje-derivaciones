@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.</texto>",
+  "contenido": "{\"motivo\": \"Dolor de rodilla con bloqueo tras torsión\", \"cita\": \"Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 639,
+  "tokens_salida": 48
+}

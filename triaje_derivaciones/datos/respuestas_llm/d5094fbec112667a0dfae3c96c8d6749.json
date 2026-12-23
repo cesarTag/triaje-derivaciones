@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Incontinencia urinaria leve al toser desde hace años.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"incontinencia\",\"estado\":\"afirmado\",\"cita\":\"Incontinencia urinaria leve al toser desde hace años.\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable, sin alarma inmediata.\",\"cita\":\"Incontinencia urinaria leve al toser desde hace años.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'incontinencia urinaria leve al toser', y aunque se extrae 'incontinencia', el catálogo tiene 'incontinencia' bajo 'incontinencia' (que está implícito en 'incontinencia' o 'incontinencia' en el catálogo de musculoesquelético, pero el término más específico y correcto es 'incontinencia' que se relaciona con 'incontinencia' en el catálogo de musculoesquelético, o simplemente se debería registrar como 'incontinencia' si se considera un hallazgo específico).\"\n    }\n  ]\n}",
+  "tokens_entrada": 1198,
+  "tokens_salida": 154
+}

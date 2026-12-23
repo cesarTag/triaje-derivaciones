@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Pcte desmayo + palpit.</texto>",
+  "contenido": "{\"motivo\": \"Desmayo con palpitaciones\", \"cita\": \"Pcte desmayo + palpit.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 619,
+  "tokens_salida": 34
+}

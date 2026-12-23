@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Heces negras como alquitrán desde ayer y debilidad marcada.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"deposiciones negras\", \"estado\": \"afirmado\", \"cita\": \"Heces negras como alquitrán desde ayer\"}], \"otros_hallazgos\": [{\"descripcion\": \"debilidad marcada\", \"estado\": \"afirmado\", \"cita\": \"debilidad marcada\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"deposiciones negras recientes sugieren sangrado digestivo\", \"cita\": \"Heces negras como alquitrán desde ayer\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2090,
+  "tokens_salida": 181
+}

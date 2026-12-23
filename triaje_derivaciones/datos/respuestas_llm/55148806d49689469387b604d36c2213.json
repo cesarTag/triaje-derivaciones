@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Cicatriz de cirugía antigua con molestia leve.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"fractura\",\"estado\":\"antecedente\",\"cita\":\"Cicatriz de cirugía antigua\"},{\"nombre\":\"dolor\",\"estado\":\"afirmado\",\"cita\":\"molestia leve\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Molestia leve sin signos de alarma ni limitación grave\",\"cita\":\"molestia leve\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"nombre poco específico\",\n      \"detalle\": \"El hallazgo 'fractura' es incorrecto. El texto menciona 'Cicatriz de cirugía antigua', que debería clasificarse bajo un nombre más específico o simplemente como un antecedente de cirugía, no necesariamente una fractura.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1200,
+  "tokens_salida": 85
+}

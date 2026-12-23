@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>sudor excesivo, temblores, insomnio, con pensamientos suicidas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideación suicida\",\"estado\":\"afirmado\",\"cita\":\"con pensamientos suicidas\"}],\"otros_hallazgos\":[{\"descripcion\":\"sudor excesivo\",\"estado\":\"afirmado\",\"cita\":\"sudor excesivo\",\"sistema\":\"otro\"},{\"descripcion\":\"temblores\",\"estado\":\"afirmado\",\"cita\":\"temblores\",\"sistema\":\"otro\"}],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Ideación suicida requiere valoración urgente por riesgo de daño grave.\",\"cita\":\"con pensamientos suicidas\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'insomnio', que debería estar listado en 'hallazgos' o 'otros_hallazgos' bajo el sistema 'salud mental' (o 'otro' si no se especifica mejor).\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sudor excesivo', que debería estar listado en 'hallazgos' o 'otros_hallazgos' bajo el sistema 'generales' (o 'otro' si no se especifica mejor) y no solo en 'otros_hallazgos' sin un sistema claro.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1241,
+  "tokens_salida": 171
+}

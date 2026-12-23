@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Cicatriz de cirugía antigua con molestia leve.</texto>",
+  "contenido": "{\n  \"motivo\": \"Molestia leve en cicatriz quirúrgica antigua\",\n  \"cita\": \"Cicatriz de cirugía antigua con molestia leve.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 622,
+  "tokens_salida": 48
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Vomitos c/ sangre y dolor abdominal fuerte.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"vómitos con sangre\", \"estado\": \"afirmado\", \"cita\": \"Vomitos c/ sangre\"}, {\"nombre\": \"dolor abdominal\", \"estado\": \"afirmado\", \"cita\": \"dolor abdominal fuerte\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Sangrado digestivo y dolor abdominal fuerte, riesgo grave.\", \"cita\": \"Vomitos c/ sangre y dolor abdominal fuerte.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2087,
+  "tokens_salida": 175
+}

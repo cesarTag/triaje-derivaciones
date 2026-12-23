@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"hipertensión\",\"estado\":\"afirmado\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"alta\",\"evolucion\":\"persiste o no mejora con tratamiento\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Hipertensión no controlada con cifras elevadas, requiere seguimiento.\",\"cita\":\"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La hipertensión no controlada con cifras de 170/100 debería clasificarse como 'Urgente' o al menos 'Preferente' con mayor énfasis, ya que las cifras son muy elevadas y no se especifica que sea un control estable. La guía indica que el dolor de pecho opresivo con síntomas o sangrado digestivo son ejemplos de riesgo vital, pero la hipertensión no controlada con cifras tan altas (170/100) implica un riesgo de daño grave en horas o días si no se maneja, lo que debería elevar la clasificación más allá de un simple 'Preferente' si no se especifica el contexto de la consulta.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1249,
+  "tokens_salida": 183
+}

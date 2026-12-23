@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de rodilla\",\"estado\":\"negado\",\"cita\":\"sin dolor\"},{\"nombre\":\"cirugía de rodilla\",\"estado\":\"antecedente\",\"cita\":\"Control posoperatorio de rodilla\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control estable de condición conocida sin alarma\",\"cita\":\"Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'buena movilidad', lo cual es un hallazgo positivo que no se ha registrado.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1226,
+  "tokens_salida": 59
+}

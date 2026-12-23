@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Sin pérdida de fuerza ni problemas para orinar, lumbago de una semana.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor lumbar\",\"estado\":\"afirmado\",\"cita\":\"lumbago de una semana\"}],\"otros_hallazgos\":[{\"descripcion\":\"problemas para orinar\",\"estado\":\"negado\",\"cita\":\"Sin pérdida de fuerza ni problemas para orinar\",\"sistema\":\"otro\"}],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor lumbar de una semana, sin alarma vital\",\"cita\":\"lumbago de una semana\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Sin pérdida de fuerza', lo cual es un hallazgo negativo relevante para el sistema musculoesquelético/neurológico y debería estar registrado, aunque sea como negación.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1220,
+  "tokens_salida": 78
+}

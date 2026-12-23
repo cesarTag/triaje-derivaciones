@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Crisis de angustia cada semana con temor a salir de casa.</texto>",
+  "contenido": "{\"motivo\": \"Crisis de angustia y ansiedad social\", \"cita\": \"Crisis de angustia cada semana con temor a salir de casa.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 39
+}

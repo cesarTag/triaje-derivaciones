@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>sudor excesivo, temblores, insomnio, con pensamientos suicidas.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La presencia de 'pensamientos suicidas' (ideación suicida) con la guía indica 'Urgente', lo cual es correcto, pero el texto también incluye 'sudor excesivo' y 'temblores'. Si estos síntomas son significativos y acompañan a la ideación suicida, podrían reforzar la necesidad de una valoración urgente, pero la lectura se centra solo en la ideación suicida para justificar la urgencia, lo cual es incompleto.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideación suicida\", \"estado\": \"afirmado\", \"cita\": \"con pensamientos suicidas\"}], \"otros_hallazgos\": [{\"descripcion\": \"sudor excesivo\", \"estado\": \"afirmado\", \"cita\": \"sudor excesivo\", \"sistema\": \"otro\"}, {\"descripcion\": \"temblores\", \"estado\": \"afirmado\", \"cita\": \"temblores\", \"sistema\": \"otro\"}], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Ideación suicida requiere valoración urgente por riesgo de daño grave.\", \"cita\": \"con pensamientos suicidas\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2215,
+  "tokens_salida": 208
+}

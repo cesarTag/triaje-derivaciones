@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.</texto>",
+  "contenido": "{\"motivo\": \"Dolor de hombro persistente limitando el trabajo\", \"cita\": \"Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 634,
+  "tokens_salida": 53
+}

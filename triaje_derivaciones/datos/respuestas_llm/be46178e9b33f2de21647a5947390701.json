@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Verrugas en las manos, sin dolor ni sangrado.</texto>",
+  "contenido": "{\"motivo\": \"Verrugas en manos sin dolor ni sangrado\", \"cita\": \"Verrugas en las manos, sin dolor ni sangrado.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 41
+}

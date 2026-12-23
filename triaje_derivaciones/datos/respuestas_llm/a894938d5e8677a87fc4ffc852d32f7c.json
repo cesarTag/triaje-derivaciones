@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control cardiológico anual, sin palpitaciones ni desmayos.</texto>",
+  "contenido": "{\"motivo\": \"Control cardiológico anual\", \"cita\": \"Control cardiológico anual, sin palpitaciones ni desmayos.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 37
+}

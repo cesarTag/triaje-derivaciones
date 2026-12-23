@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Sangrado abundante por el recto con mareo.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"sangrado\", \"estado\": \"afirmado\", \"cita\": \"Sangrado abundante por el recto\"}], \"otros_hallazgos\": [{\"descripcion\": \"mareo\", \"estado\": \"afirmado\", \"cita\": \"mareo\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Sangrado abundante con mareo sugiere riesgo vital\", \"cita\": \"Sangrado abundante por el recto con mareo\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2086,
+  "tokens_salida": 171
+}

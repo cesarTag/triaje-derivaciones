@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Opresión en el pecho que se irradia al brazo izquierdo, con sudor frío.</texto>",
+  "contenido": "{\"motivo\": \"Opresión en el pecho irradiada al brazo izquierdo\", \"cita\": \"Opresión en el pecho que se irradia al brazo izquierdo, con sudor frío.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 631,
+  "tokens_salida": 51
+}

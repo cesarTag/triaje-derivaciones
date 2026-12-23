@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Sin pérdida de fuerza ni problemas para orinar, lumbago de una semana.</texto>",
+  "contenido": "{\"motivo\": \"Lumbago de una semana sin signos de alarma\", \"cita\": \"lumbago de una semana\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 35
+}

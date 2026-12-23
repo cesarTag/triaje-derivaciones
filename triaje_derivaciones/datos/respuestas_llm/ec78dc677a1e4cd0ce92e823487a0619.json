@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Se desmayó en la calle y refiere el corazón muy acelerado.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"desmayo\", \"estado\": \"afirmado\", \"cita\": \"Se desmayó en la calle\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"refiere el corazón muy acelerado\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"cardiovascular\", \"lectura_de_la_guia\": {\"razon\": \"Desmayo con palpitaciones sugiere riesgo cardiovascular\", \"cita\": \"Se desmayó en la calle y refiere el corazón muy acelerado.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2091,
+  "tokens_salida": 181
+}

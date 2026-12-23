@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"esguince\", \"estado\": \"antecedente\", \"cita\": \"Esguince de tobillo hace dos semanas\"}, {\"nombre\": \"deformidad\", \"estado\": \"negado\", \"cita\": \"sin deformidad\"}], \"otros_hallazgos\": [], \"agudeza\": \"semanas\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de lesión estable sin alarma vital\", \"cita\": \"Esguince de tobillo hace dos semanas\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2097,
+  "tokens_salida": 170
+}

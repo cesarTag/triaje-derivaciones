@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Episodio de desmayo hace cinco años, estudiado y sin recurrencia.</texto>",
+  "contenido": "{\"motivo\": \"Episodio de desmayo pasado\", \"cita\": \"Episodio de desmayo hace cinco años, estudiado y sin recurrencia.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 45
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Solicita certificado de aptitud para actividad física, sin síntomas.</texto>",
+  "contenido": "{\"hallazgos\": [], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"tamizaje o certificado\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Consulta para certificado de aptitud física sin síntomas de alarma\", \"cita\": \"Solicita certificado de aptitud para actividad física, sin síntomas.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2089,
+  "tokens_salida": 123
+}

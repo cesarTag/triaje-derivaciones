@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de pecho leve al toser, sin fiebre.</texto>",
+  "contenido": "{\"motivo\": \"Dolor torácico leve al toser\", \"cita\": \"Dolor de pecho leve al toser, sin fiebre.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 623,
+  "tokens_salida": 39
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor de talón\", \"estado\": \"afirmado\", \"cita\": \"Dolor de talón al caminar desde hace meses\"}], \"otros_hallazgos\": [], \"agudeza\": \"meses o más\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Molestia crónica sin alarma, requiere evaluación de soporte\", \"cita\": \"Dolor de talón al caminar desde hace meses\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2095,
+  "tokens_salida": 153
+}

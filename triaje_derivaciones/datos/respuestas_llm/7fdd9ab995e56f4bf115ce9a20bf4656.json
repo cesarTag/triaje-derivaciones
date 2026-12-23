@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Pcte desmayo + palpit.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"desmayo\",\"estado\":\"afirmado\",\"cita\":\"desmayo\"},{\"nombre\":\"palpitaciones\",\"estado\":\"afirmado\",\"cita\":\"palpit.\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Desmayo con palpitaciones es riesgo vital en horas.\",\"cita\":\"desmayo + palpit.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía establece que 'desmayo con palpitaciones' es un signo de riesgo vital en pocas horas, lo cual justifica la clasificación 'Urgente'. Sin embargo, la extracción no menciona la presencia de síntomas asociados al desmayo o palpitaciones que lo califiquen como riesgo vital en horas, solo menciona los eventos en sí. Aunque la combinación es altamente sugestiva, la lectura se basa en la presencia de los dos elementos sin confirmar el contexto de riesgo vital inmediato.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1199,
+  "tokens_salida": 138
+}

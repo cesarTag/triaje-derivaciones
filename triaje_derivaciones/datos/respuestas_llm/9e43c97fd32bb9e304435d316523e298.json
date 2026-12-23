@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fractura de antebrazo con hueso expuesto.</texto>",
+  "contenido": "{\n  \"motivo\": \"Fractura de antebrazo con hueso expuesto\",\n  \"cita\": \"Fractura de antebrazo con hueso expuesto.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 623,
+  "tokens_salida": 52
+}

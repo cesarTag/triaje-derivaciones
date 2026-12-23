@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Paciente [NOMBRE], se desmayó en la calle y refiere el corazón muy acelerado.</texto>",
+  "contenido": "{\"motivo\": \"Síncope con palpitaciones\", \"cita\": \"se desmayó en la calle y refiere el corazón muy acelerado\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 630,
+  "tokens_salida": 41
+}

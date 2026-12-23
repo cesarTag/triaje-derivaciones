@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fractura de muñeca consolidada, control a los tres meses.</texto>",
+  "contenido": "{\"motivo\": \"Control de fractura de muñeca consolidada\", \"cita\": \"Fractura de muñeca consolidada, control a los tres meses.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 41
+}

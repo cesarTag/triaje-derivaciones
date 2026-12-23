@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"deposiciones negras\",\"estado\":\"afirmado\",\"cita\":\"Deposiciones negras\"},{\"nombre\":\"hemoglobina baja\",\"estado\":\"afirmado\",\"cita\":\"hemoglobina baja\"}],\"otros_hallazgos\":[{\"descripcion\":\"mareos\",\"estado\":\"afirmado\",\"cita\":\"mareos desde hace dos días\",\"sistema\":\"otro\"}],\"agudeza\":\"días\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Sangrado digestivo y anemia, requiere valoración\",\"cita\":\"Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La presencia de deposiciones negras (sangrado digestivo) y hemoglobina baja sugiere un riesgo de daño grave que debería clasificar como 'Urgente' o al menos 'Preferente' con mayor justificación, no solo 'Preferente' sin más matices de alarma.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1246,
+  "tokens_salida": 99
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- estado incorrecto: El hallazgo 'dolor torácico' está marcado como 'negado', pero el texto solo dice 'sin dolor torácico', lo cual es correcto. Sin embargo, el texto no menciona ningún antecedente de dolor torácico, solo su negación actual. No hay un error claro de estado, pero se debe revisar si el 'dolor torácico' debería estar en el catálogo como 'dolor torácico opresivo' o simplemente 'dolor torácico' si se quiere ser más específico con el catálogo.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"hipertensión\", \"estado\": \"afirmado\", \"cita\": \"hipertensión bien controlada\"}, {\"nombre\": \"dolor torácico\", \"estado\": \"negado\", \"cita\": \"sin dolor torácico\"}, {\"nombre\": \"palpitaciones\", \"estado\": \"negado\", \"cita\": \"ni palpitaciones\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control estable de condición crónica sin alarma\", \"cita\": \"Control anual de paciente con hipertensión bien controlada\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2230,
+  "tokens_salida": 194
+}

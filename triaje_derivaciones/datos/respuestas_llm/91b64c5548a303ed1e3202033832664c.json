@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Mareo leve al levantarse rápido.</texto>",
+  "contenido": "{\"motivo\": \"Mareo leve al levantarse rápido\", \"cita\": \"Mareo leve al levantarse rápido.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 619,
+  "tokens_salida": 33
+}

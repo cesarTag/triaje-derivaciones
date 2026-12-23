@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- estado incorrecto: El hallazgo 'palpitaciones' está marcado como 'negado' con la cita 'sin síntomas'. 'Sin síntomas' no niega específicamente palpitaciones; solo niega la presencia de síntomas en general, por lo que este hallazgo debería ser omitido o su estado revisado si el texto lo niega explícitamente.\n- lectura de la guía incorrecta: La guía clasifica el hallazgo como 'Regular' basándose en 'Control de hallazgo estable sin síntomas de alarma'. Sin embargo, la presencia de un 'Soplo cardíaco nuevo' en un control, aunque asintomático, requiere una evaluación más atenta que podría elevar la urgencia más allá de 'Regular' si se considera un signo de alarma potencial, o al menos debe ser revisado por un especialista, lo que podría llevar a una clasificación de 'Revisión humana' si no se especifica el manejo.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"soplo cardíaco\", \"estado\": \"afirmado\", \"cita\": \"Soplo cardíaco nuevo\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"empeora o cambia\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"Cardiología\", \"lectura_de_la_guia\": {\"razon\": \"Soplo cardíaco nuevo requiere evaluación especializada, aunque asintomático.\", \"cita\": \"Soplo cardíaco nuevo en el control\", \"urgencia\": \"Preferente\"}}",
+  "tokens_entrada": 2304,
+  "tokens_salida": 155
+}

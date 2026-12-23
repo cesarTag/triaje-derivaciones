@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor de espalda después de jardinear, mejora con reposo.</texto>",
+  "contenido": "{\n  \"motivo\": \"Dolor de espalda tras jardinería, mejora con reposo\",\n  \"cita\": \"Dolor de espalda después de jardinear, mejora con reposo.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 625,
+  "tokens_salida": 54
+}

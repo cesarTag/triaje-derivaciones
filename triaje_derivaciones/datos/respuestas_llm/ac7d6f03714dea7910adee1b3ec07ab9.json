@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"psoriasis\",\"estado\":\"negado\",\"cita\":\"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'psoriasis' está marcado como 'negado', pero el texto afirma explícitamente 'Psoriasis extensa...'. Debe estar marcado como 'afirmado'.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente la situación como 'Preferente' (síntomas que limitan la vida diaria o que cambian con rapidez, sin riesgo inmediato), pero la razón debe reflejar que la limitación funcional y la falta de respuesta al tratamiento tópico son los factores clave para esta clasificación, no solo la mención general del texto.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1213,
+  "tokens_salida": 171
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Fiebre de 40 grados con ampollas en la piel y llagas en la boca.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"fiebre\",\"estado\":\"afirmado\",\"cita\":\"Fiebre de 40 grados\"},{\"nombre\":\"ampollas\",\"estado\":\"afirmado\",\"cita\":\"ampollas en la piel\"},{\"nombre\":\"lesiones en mucosas\",\"estado\":\"afirmado\",\"cita\":\"llagas en la boca\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"fiebre alta con erupción y lesiones mucosas\",\"cita\":\"Fiebre de 40 grados con ampollas en la piel y llagas en la boca.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Fiebre de 40 grados', lo cual es un hallazgo de 'fiebre' (generales), pero la extracción solo lo registra como 'fiebre' sin especificar la temperatura, lo cual es un detalle importante para la gravedad.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1259,
+  "tokens_salida": 92
+}

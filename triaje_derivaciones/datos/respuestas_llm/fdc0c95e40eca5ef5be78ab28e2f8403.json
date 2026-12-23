@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Mareo ocasional al estar mucho tiempo de pie.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica el mareo ocasional al estar mucho tiempo de pie como 'Regular', pero este síntoma, aunque leve, podría indicar un problema de ortostasis que requiere más evaluación que solo 'Regular' si se considera el riesgo de desmayo o síncope, aunque en este caso la clasificación de 'Regular' no es un error grave, se mantiene la observación de que la guía no está diseñada para clasificar síntomas ortostáticos específicos.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"mareos\", \"estado\": \"afirmado\", \"cita\": \"Mareo ocasional\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntoma leve sin riesgo vital inmediato, requiere evaluación.\", \"cita\": \"Mareo ocasional al estar mucho tiempo de pie.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2205,
+  "tokens_salida": 143
+}

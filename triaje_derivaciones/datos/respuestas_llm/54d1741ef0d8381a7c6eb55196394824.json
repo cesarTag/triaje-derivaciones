@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Vómitos aislados por una comida en mal estado, ya sin síntomas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"vómitos\",\"estado\":\"antecedente\",\"cita\":\"Vómitos aislados por una comida en mal estado\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Síntoma pasado y sin síntomas activos, sin alarma\",\"cita\":\"Vómitos aislados por una comida en mal estado\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'Vómitos aislados por una comida en mal estado' como 'Regular', pero dado que es un síntoma pasado y sin alarma, la clasificación más adecuada sería 'Regular' o incluso 'No indicada' si no hay seguimiento, pero la guía no establece que 'Regular' sea incorrecto aquí. Sin embargo, el error más grave es que la guía no debe subestimar el riesgo. Dado que el texto indica que ya no hay síntomas, la clasificación 'Regular' es aceptable, pero si se interpreta que la ausencia de síntomas activos lo hace menos que 'Regular', se podría objetar. No obstante, siguiendo estrictamente la guía, 'Regular' es apropiado para un síntoma pasado sin alarma. No se detecta un error claro de subestimación de riesgo vital.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1204,
+  "tokens_salida": 207
+}

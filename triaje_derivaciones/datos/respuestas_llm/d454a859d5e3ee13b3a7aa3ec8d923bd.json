@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"colesterol elevado\", \"estado\": \"afirmado\", \"cita\": \"Control anual de colesterol elevado\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"medicina interna\", \"lectura_de_la_guia\": {\"razon\": \"Control estable de condición conocida sin alarma\", \"cita\": \"Control anual de colesterol elevado\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2091,
+  "tokens_salida": 138
+}

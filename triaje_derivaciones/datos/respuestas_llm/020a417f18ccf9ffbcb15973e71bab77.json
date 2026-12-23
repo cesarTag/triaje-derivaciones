@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor en el pecho tipo peso, apretado, con sudor y ganas de vomitar.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico opresivo\",\"estado\":\"afirmado\",\"cita\":\"Dolor en el pecho tipo peso, apretado\"},{\"nombre\":\"vómitos\",\"estado\":\"afirmado\",\"cita\":\"ganas de vomitar\"}],\"otros_hallazgos\":[{\"descripcion\":\"sudor\",\"estado\":\"afirmado\",\"cita\":\"con sudor\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dolor opresivo en pecho con síntomas de alarma\",\"cita\":\"Dolor en el pecho tipo peso, apretado\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'ganas de vomitar', lo cual se interpreta como náuseas o vómitos inminentes. Aunque se extraen 'vómitos' en los hallazgos, el término 'ganas de vomitar' se relaciona más con 'náuseas' (catálogo: generales), que debería estar considerado o al menos se debe notar la ambigüedad.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía establece que el dolor de pecho opresivo con síntomas es 'Urgente'. Sin embargo, el texto también menciona 'sudor', que es un síntoma de alarma. La lectura es correcta en cuanto a la urgencia, pero se debe asegurar que la presencia de sudor junto al dolor opresivo refuerza la clasificación de 'Urgente' según la guía.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1252,
+  "tokens_salida": 224
+}

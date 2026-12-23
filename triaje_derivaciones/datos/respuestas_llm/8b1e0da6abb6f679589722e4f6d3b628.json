@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control posoperatorio de rodilla sin dolor\",\n  \"cita\": \"Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 630,
+  "tokens_salida": 55
+}

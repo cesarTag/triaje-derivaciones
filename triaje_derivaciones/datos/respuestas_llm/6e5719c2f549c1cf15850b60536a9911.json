@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Fractura expuesta de tibia operada hace dos años, control con buena movilidad.</texto>",
+  "contenido": "{\"motivo\": \"Control de fractura expuesta antigua\", \"cita\": \"Fractura expuesta de tibia operada hace dos años, control con buena movilidad.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 42
+}

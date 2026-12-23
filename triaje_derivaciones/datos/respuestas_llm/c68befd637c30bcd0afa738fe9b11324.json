@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor de talón\",\"estado\":\"afirmado\",\"cita\":\"Dolor de talón al caminar desde hace meses\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Molestia crónica sin alarma, requiere evaluación de soporte\",\"cita\":\"Dolor de talón al caminar desde hace meses\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin otros síntomas', lo cual implica la ausencia de otros síntomas que podrían ser relevantes, pero no se ha registrado ninguna omisión de hallazgos específicos.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1203,
+  "tokens_salida": 73
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"lunar\",\"estado\":\"afirmado\",\"cita\":\"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.\"},{\"nombre\":\"sangrado\",\"estado\":\"negado\",\"cita\":\"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'cambió de color y de bordes', lo cual se relaciona con el hallazgo 'lunar' pero no captura la descripción específica de cambio de color/bordes, que es más específico que solo 'lunar'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1244,
+  "tokens_salida": 87
+}

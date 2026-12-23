@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor lumbar crónico que mejora con ejercicios, sin pérdida de fuerza.</texto>",
+  "contenido": "{\n  \"motivo\": \"Dolor lumbar crónico que mejora con ejercicios\",\n  \"cita\": \"Dolor lumbar crónico que mejora con ejercicios, sin pérdida de fuerza.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 626,
+  "tokens_salida": 51
+}

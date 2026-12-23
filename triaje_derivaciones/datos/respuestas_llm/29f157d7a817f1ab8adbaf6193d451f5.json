@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Herida en el muslo con fragmento óseo visible tras accidente en moto.</texto>",
+  "contenido": "{\"motivo\": \"Herida con fragmento óseo visible tras accidente\", \"cita\": \"Herida en el muslo con fragmento óseo visible tras accidente en moto.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 47
+}

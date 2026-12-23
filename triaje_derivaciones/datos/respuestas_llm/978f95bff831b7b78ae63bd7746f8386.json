@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Vómitos con sangre y dolor abdominal intenso desde anoche.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"vómitos con sangre\",\"estado\":\"afirmado\",\"cita\":\"Vómitos con sangre\"},{\"nombre\":\"dolor abdominal\",\"estado\":\"afirmado\",\"cita\":\"dolor abdominal intenso\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Sangrado digestivo y dolor intenso, riesgo de daño grave.\",\"cita\":\"Vómitos con sangre y dolor abdominal intenso desde anoche.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dolor abdominal intenso', y aunque se extrae 'dolor abdominal', el adjetivo 'intenso' es un detalle de la intensidad que debería considerarse o al menos no omitirse si se está analizando la gravedad.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1220,
+  "tokens_salida": 89
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Sangrado leve de encías al cepillarse.</texto>",
+  "contenido": "{\n  \"motivo\": \"Sangrado leve de encías al cepillarse\",\n  \"cita\": \"Sangrado leve de encías al cepillarse.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 622,
+  "tokens_salida": 48
+}

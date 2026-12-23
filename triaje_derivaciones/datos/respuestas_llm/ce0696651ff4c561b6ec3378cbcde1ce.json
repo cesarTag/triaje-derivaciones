@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor de pecho leve al toser, sin fiebre.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor torácico\", \"estado\": \"afirmado\", \"cita\": \"Dolor de pecho leve al toser\"}, {\"nombre\": \"fiebre\", \"estado\": \"negado\", \"cita\": \"sin fiebre\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Dolor torácico leve sin signos de alarma vital\", \"cita\": \"Dolor de pecho leve al toser\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2088,
+  "tokens_salida": 168
+}

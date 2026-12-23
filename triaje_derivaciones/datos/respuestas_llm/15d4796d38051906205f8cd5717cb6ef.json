@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dolor lumbar crónico que mejora con ejercicios, sin pérdida de fuerza.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor lumbar\", \"estado\": \"afirmado\", \"cita\": \"Dolor lumbar crónico\"}, {\"nombre\": \"pérdida de fuerza\", \"estado\": \"negado\", \"cita\": \"sin pérdida de fuerza\"}], \"otros_hallazgos\": [], \"agudeza\": \"meses o más\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de dolor crónico que mejora con ejercicio\", \"cita\": \"Dolor lumbar crónico que mejora con ejercicios\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2091,
+  "tokens_salida": 173
+}

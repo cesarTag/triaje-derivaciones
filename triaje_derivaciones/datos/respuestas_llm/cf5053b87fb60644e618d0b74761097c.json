@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Episodio de desmayo hace cinco años, estudiado y sin recurrencia.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"desmayo\",\"estado\":\"antecedente\",\"cita\":\"Episodio de desmayo hace cinco años\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Antecedente sin síntomas activos, control estable\",\"cita\":\"Episodio de desmayo hace cinco años\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica el antecedente de desmayo como 'Regular' cuando el texto indica que fue estudiado y sin recurrencia, lo cual es correcto, pero la guía no debe subestimar el riesgo. En este caso, no hay un error de subestimación claro basado en la guía, pero se debe revisar si el antecedente por sí solo justifica una clasificación de riesgo más alta o más baja. Dado que el texto lo califica como 'estudiado y sin recurrencia', 'Regular' es apropiado, pero se mantiene la revisión por si el sistema lo interpreta como un riesgo latente.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1198,
+  "tokens_salida": 168
+}

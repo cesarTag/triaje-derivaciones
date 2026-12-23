@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Crisis de angustia cada semana con temor a salir de casa.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía clasifica 'dolor persistente que no mejora con tratamiento' como Preferente. Aunque la descripción de la ansiedad es correcta, la guía no establece que 'Crisis de angustia cada semana con temor a salir de casa' sea automáticamente 'Preferente'; más bien, los síntomas que limitan la vida diaria son el criterio, y la lectura es correcta en este caso, pero se debe revisar si hay un riesgo más alto. Sin embargo, dado que el texto describe una condición crónica y limitante, y la guía lo usa como ejemplo de 'Preferente', no se considera un error grave de subestimación, pero se mantiene la revisión por si el patrón de 'cada semana' sugiere algo más que solo 'Preferente'.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"crisis de angustia\", \"estado\": \"afirmado\", \"cita\": \"Crisis de angustia\"}, {\"nombre\": \"temor a salir\", \"estado\": \"afirmado\", \"cita\": \"temor a salir de casa\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"persiste o no mejora con tratamiento\", \"impacto_funcional\": true, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Síntomas crónicos que limitan la vida diaria sin riesgo inmediato.\", \"cita\": \"Crisis de angustia cada semana con temor a salir de casa\", \"urgencia\": \"Preferente\"}}",
+  "tokens_entrada": 2263,
+  "tokens_salida": 186
+}

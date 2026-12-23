@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Lesiones en la piel que se desprenden, fiebre y ojos rojos.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"erupción\", \"estado\": \"afirmado\", \"cita\": \"Lesiones en la piel que se desprenden\"}, {\"nombre\": \"fiebre\", \"estado\": \"afirmado\", \"cita\": \"fiebre\"}], \"otros_hallazgos\": [{\"descripcion\": \"ojos rojos\", \"estado\": \"afirmado\", \"cita\": \"ojos rojos\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Erupción con fiebre y ojos rojos, requiere valoración\", \"cita\": \"Lesiones en la piel que se desprenden, fiebre y ojos rojos.\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2092,
+  "tokens_salida": 208
+}

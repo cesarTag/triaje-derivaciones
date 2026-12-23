@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Hormigueo en las manos al despertar.</texto>",
+  "contenido": "{\"hallazgos\": [], \"otros_hallazgos\": [{\"descripcion\": \"hormigueo en las manos al despertar\", \"estado\": \"afirmado\", \"cita\": \"Hormigueo en las manos al despertar.\", \"sistema\": \"otro\"}], \"agudeza\": \"horas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Síntoma leve sin alarma inmediata, requiere evaluación.\", \"cita\": \"Hormigueo en las manos al despertar.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2086,
+  "tokens_salida": 158
+}

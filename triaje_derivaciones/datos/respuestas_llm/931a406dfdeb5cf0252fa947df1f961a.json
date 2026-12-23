@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Debilidad de un lado del cuerpo y dificultad para hablar desde hace una hora.</texto>",
+  "contenido": "{\"motivo\": \"Debilidad y dificultad para hablar de inicio agudo\", \"cita\": \"Debilidad de un lado del cuerpo y dificultad para hablar desde hace una hora.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 46
+}

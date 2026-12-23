@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Deposiciones color negro, pegajosas, con mareo al ponerse de pie.</texto>",
+  "contenido": "{\"motivo\": \"Deposiciones negras y mareo al ponerse de pie\", \"cita\": \"Deposiciones color negro, pegajosas, con mareo al ponerse de pie.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 47
+}

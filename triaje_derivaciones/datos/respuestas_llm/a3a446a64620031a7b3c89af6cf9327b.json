@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor precordial intenso hace una hora, con náuseas.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor torácico opresivo\",\"estado\":\"afirmado\",\"cita\":\"Dolor precordial intenso hace una hora\"}],\"otros_hallazgos\":[{\"descripcion\":\"náuseas\",\"estado\":\"afirmado\",\"cita\":\"con náuseas\",\"sistema\":\"digestivo\"}],\"agudeza\":\"horas\",\"intensidad\":\"alta\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"Cardiología\",\"lectura_de_la_guia\":{\"razon\":\"Dolor torácico opresivo con síntomas, riesgo vital en horas\",\"cita\":\"Dolor precordial intenso hace una hora\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Dolor precordial intenso', que debería mapearse a 'dolor torácico opresivo' o 'dolor torácico' en lugar de solo 'dolor torácico opresivo' sin especificar la intensidad o la naturaleza opresiva, aunque la guía lo interpreta como tal. Además, 'dolor precordial intenso' es más específico que solo 'dolor torácico opresivo' si no se confirma la opresividad.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"Las náuseas son un síntoma general que debería estar listado en 'hallazgos' o al menos en 'otros_hallazgos' sin forzar el sistema 'digestivo' si no hay más información, aunque el sistema digestivo es plausible, el hallazgo en sí es un síntoma general.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1227,
+  "tokens_salida": 225
+}

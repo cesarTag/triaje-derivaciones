@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Reacción alérgica con hinchazón de la lengua y dificultad para tragar saliva.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dificultad para tragar\",\"estado\":\"afirmado\",\"cita\":\"dificultad para tragar saliva\"}],\"otros_hallazgos\":[{\"descripcion\":\"hinchazón de la lengua\",\"estado\":\"afirmado\",\"cita\":\"hinchazón de la lengua\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":true,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Dificultad para tragar sugiere riesgo de vía aérea\",\"cita\":\"dificultad para tragar saliva\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'hinchazón de la lengua', que debería estar en la lista de hallazgos o en 'otros_hallazgos' con un nombre más específico si existe en el catálogo, o al menos ser reconocido como un signo de alarma.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica como 'Urgente' basándose en 'dificultad para tragar saliva'. Aunque es un signo de alarma, la guía establece que el riesgo vital o de daño grave en pocas horas o días incluye 'sangrado digestivo' o 'pérdida de fuerza con compromiso de esfínteres', pero la dificultad para tragar (disfagia) por hinchazón de lengua es un signo de alarma que justifica la urgencia, pero la justificación debe ser más precisa o considerar la combinación de síntomas.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1230,
+  "tokens_salida": 226
+}

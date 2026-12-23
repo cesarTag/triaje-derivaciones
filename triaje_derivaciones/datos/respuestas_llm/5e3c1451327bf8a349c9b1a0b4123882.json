@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"dolor de rodilla\", \"estado\": \"negado\", \"cita\": \"sin dolor\"}], \"otros_hallazgos\": [], \"agudeza\": \"meses o más\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control estable de condición conocida sin alarma\", \"cita\": \"Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2223,
+  "tokens_salida": 151
+}

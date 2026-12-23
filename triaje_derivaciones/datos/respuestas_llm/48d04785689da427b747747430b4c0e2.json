@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"soplo cardíaco\",\"estado\":\"afirmado\",\"cita\":\"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.\"},{\"nombre\":\"síntomas\",\"estado\":\"negado\",\"cita\":\"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'Preferente' para síntomas que limitan la vida diaria o que cambian con rapidez, sin riesgo inmediato. Un soplo cardíaco nuevo, aunque no se especifica su impacto, se considera un hallazgo que requiere seguimiento, pero la clasificación de 'Preferente' es demasiado alta sin más información de alarma. Además, el texto indica 'sin síntomas', lo cual debería bajar la urgencia.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1247,
+  "tokens_salida": 126
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Infarto hace ocho años, asintomático, control anual.</texto>",
+  "contenido": "{\"motivo\": \"Control de condición estable\", \"cita\": \"Infarto hace ocho años, asintomático, control anual.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 36
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Convulsión por primera vez hace una hora, sigue confuso.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"desmayo\",\"estado\":\"afirmado\",\"cita\":\"Convulsión por primera vez hace una hora\"}],\"otros_hallazgos\":[{\"descripcion\":\"confusión\",\"estado\":\"afirmado\",\"cita\":\"sigue confuso\",\"sistema\":\"otro\"}],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Convulsión reciente con alteración del estado mental\",\"cita\":\"Convulsión por primera vez hace una hora\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Convulsión por primera vez hace una hora', lo cual es un evento neurológico agudo y debe registrarse como un hallazgo específico (aunque no esté en el catálogo, es más específico que solo 'desmayo').\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica como 'Urgente' por 'Convulsión reciente con alteración del estado mental'. Aunque es un signo de alarma, la guía define 'Urgente' con criterios muy específicos (ej. dolor opresivo, sangrado digestivo, etc.). La convulsión reciente con alteración del estado mental es un signo de alarma que justifica una evaluación urgente, pero la justificación debe ser más precisa o el nivel de urgencia debe ser revisado si no encaja en los ejemplos dados.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1216,
+  "tokens_salida": 221
+}

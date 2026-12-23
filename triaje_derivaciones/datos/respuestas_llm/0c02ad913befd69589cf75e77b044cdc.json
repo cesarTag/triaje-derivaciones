@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Heces oscuras por tratamiento con hierro, sin otros síntomas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Heces oscuras por tratamiento con hierro\",\n  \"cita\": \"Heces oscuras por tratamiento con hierro, sin otros síntomas.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 624,
+  "tokens_salida": 48
+}

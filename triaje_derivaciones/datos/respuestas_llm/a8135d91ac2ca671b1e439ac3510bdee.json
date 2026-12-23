@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar.</texto>",
+  "contenido": "{\"motivo\": \"Ánimo bajo y dificultad laboral\", \"cita\": \"Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar.\", \"urgencia\": \"Preferente\"}",
+  "tokens_entrada": 634,
+  "tokens_salida": 49
+}

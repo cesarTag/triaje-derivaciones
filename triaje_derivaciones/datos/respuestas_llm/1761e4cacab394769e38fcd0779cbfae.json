@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Dolor retroesternal que no se pasa en reposo, irradiado a la mandíbula.</texto>",
+  "contenido": "{\"motivo\": \"Dolor retroesternal irradiado a mandíbula\", \"cita\": \"Dolor retroesternal que no se pasa en reposo, irradiado a la mandíbula.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 632,
+  "tokens_salida": 52
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"palpitaciones\", \"estado\": \"afirmado\", \"cita\": \"palpitaciones frecuentes\"}, {\"nombre\": \"extrasístoles\", \"estado\": \"afirmado\", \"cita\": \"extrasístoles\"}], \"otros_hallazgos\": [], \"agudeza\": \"semanas\", \"intensidad\": \"no indicada\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"cardiovascular\", \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable sin alarma inmediata\", \"cita\": \"Control por palpitaciones frecuentes desde hace tres semanas\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2098,
+  "tokens_salida": 165
+}

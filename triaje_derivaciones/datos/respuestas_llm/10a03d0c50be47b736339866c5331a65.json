@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Palpitaciones ocasionales al tomar café, electrocardiograma normal.</texto>",
+  "contenido": "{\"motivo\": \"Palpitaciones ocasionales al tomar café\", \"cita\": \"Palpitaciones ocasionales al tomar café\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 35
+}

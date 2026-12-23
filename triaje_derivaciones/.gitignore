@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+resultados/*
+!resultados/.gitkeep
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+# backend/datos_publicados/ sí se versiona: es lo que la API lee en Vercel (make preparar-despliegue)
+.vercel/

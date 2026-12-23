@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace un año.</texto>",
+  "contenido": "{\"motivo\": \"Desmayo súbito con palpitaciones intensas\", \"cita\": \"Desmayo súbito esta mañana con palpitaciones intensas\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 634,
+  "tokens_salida": 45
+}

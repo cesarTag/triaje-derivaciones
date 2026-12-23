@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>No tiene ideas de hacerse daño, consulta por insomnio.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"ideas de hacerse daño\",\"estado\":\"negado\",\"cita\":\"No tiene ideas de hacerse daño\"},{\"nombre\":\"insomnio\",\"estado\":\"afirmado\",\"cita\":\"consulta por insomnio\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Consulta por insomnio, condición estable sin alarma\",\"cita\":\"consulta por insomnio\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'ideas de hacerse daño' está marcado como 'negado', pero el texto lo niega explícitamente ('No tiene ideas de hacerse daño'), lo cual es correcto. Sin embargo, el sistema debe entender que la negación de un síntoma de alarma es un dato clave. No hay un error de estado claro, pero se debe asegurar que la negación de un riesgo vital no se interprete como ausencia de riesgo.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica la consulta por insomnio como 'Regular'. Dado que el texto solo menciona 'consulta por insomnio' y niega activamente cualquier signo de alarma (como ideación suicida), la clasificación 'Regular' es correcta según la guía. No hay un error de subestimación evidente basado en la información proporcionada.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1207,
+  "tokens_salida": 223
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor lumbar crónico que mejora con ejercicios, sin pérdida de fuerza.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor lumbar\",\"estado\":\"afirmado\",\"cita\":\"Dolor lumbar crónico\"},{\"nombre\":\"pérdida de fuerza\",\"estado\":\"negado\",\"cita\":\"sin pérdida de fuerza\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de dolor crónico que mejora con ejercicio\",\"cita\":\"Dolor lumbar crónico que mejora con ejercicios\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'pérdida de fuerza' está marcado como 'negado', pero el texto lo menciona explícitamente como una negación ('sin pérdida de fuerza'), por lo que el estado es correcto, pero se debe revisar si el hallazgo en sí mismo debería estar en el catálogo. 'Pérdida de fuerza' sí está en el catálogo (musculoesquelético), y su negación es correcta.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'crónico', que es un descriptor de la condición y debería considerarse en la descripción del hallazgo o en la evolución, aunque no es un hallazgo discreto del catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1213,
+  "tokens_salida": 189
+}

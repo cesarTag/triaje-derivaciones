@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"estrés\",\"estado\":\"afirmado\",\"cita\":\"Estrés laboral leve\"},{\"nombre\":\"ideas de hacerse daño\",\"estado\":\"negado\",\"cita\":\"sin ideas de hacerse daño\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"leve\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de condición estable sin alarma vital\",\"cita\":\"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Estrés laboral leve' que debería ser capturado como un hallazgo en la categoría de salud mental o como un hallazgo general, además de ser el foco de la consulta.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1212,
+  "tokens_salida": 78
+}

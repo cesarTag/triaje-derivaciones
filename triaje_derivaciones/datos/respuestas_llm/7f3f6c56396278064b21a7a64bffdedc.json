@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Refiere ideas de quitarse la vida con un plan definido para esta semana.</texto>",
+  "contenido": "{\n\"motivo\": \"Ideas de quitarse la vida con plan definido\",\n\"cita\": \"Refiere ideas de quitarse la vida con un plan definido para esta semana.\",\n\"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 627,
+  "tokens_salida": 51
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.</texto>",
+  "contenido": "{\"motivo\": \"Erupción extensa con fiebre y ampollas en mucosas\", \"cita\": \"Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 632,
+  "tokens_salida": 53
+}

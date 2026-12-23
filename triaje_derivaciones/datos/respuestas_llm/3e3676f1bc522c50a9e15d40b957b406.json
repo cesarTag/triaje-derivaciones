@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Consulta por miopía y control de la vista; derivar a oftalmología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"miopía\",\"estado\":\"negado\",\"cita\":\"Consulta por miopía y control de la vista; derivar a oftalmología.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Consulta por miopía y control de la vista; derivar a oftalmología.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"estado incorrecto\",\n      \"detalle\": \"El hallazgo 'miopía' está marcado como 'negado', pero el texto lo menciona como motivo de consulta ('Consulta por miopía...'), lo que implica que está presente o es el motivo de la consulta, por lo que debería estar afirmado.\"\n    },\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'control de la vista', que es un hallazgo o motivo de consulta que no ha sido capturado.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica correctamente como 'Regular' (control de condición estable), pero el error es que la razón para la clasificación se basa en la premisa de que el hallazgo está negado, cuando en realidad es un motivo de consulta establecido.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1215,
+  "tokens_salida": 215
+}

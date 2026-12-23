@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Vómitos aislados por una comida en mal estado, ya sin síntomas.</texto>",
+  "contenido": "{\n  \"motivo\": \"Vómitos aislados por comida en mal estado\",\n  \"cita\": \"Vómitos aislados por una comida en mal estado, ya sin síntomas.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 628,
+  "tokens_salida": 55
+}

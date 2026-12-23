@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Fractura expuesta de tibia operada hace dos años, control con buena movilidad.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"fractura expuesta\",\"estado\":\"antecedente\",\"cita\":\"Fractura expuesta de tibia operada hace dos años\"}],\"otros_hallazgos\":[],\"agudeza\":\"semanas\",\"intensidad\":\"no indicada\",\"evolucion\":\"estable o en mejoría\",\"impacto_funcional\":false,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Control de antecedente estable sin alarma\",\"cita\":\"control con buena movilidad\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'tibia', que es un hueso y debería estar asociado al hallazgo musculoesquelético, aunque el hallazgo principal es 'fractura expuesta'.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1193,
+  "tokens_salida": 75
+}

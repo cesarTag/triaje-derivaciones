@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Crisis de angustia cada semana con temor a salir de casa.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"crisis de angustia\",\"estado\":\"afirmado\",\"cita\":\"Crisis de angustia\"},{\"nombre\":\"temor a salir\",\"estado\":\"afirmado\",\"cita\":\"temor a salir de casa\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"persiste o no mejora con tratamiento\",\"impacto_funcional\":true,\"tipo_consulta\":\"control\",\"especialidad_mencionada\":\"salud mental\",\"lectura_de_la_guia\":{\"razon\":\"Síntomas crónicos que limitan la vida diaria sin riesgo inmediato.\",\"cita\":\"Crisis de angustia cada semana con temor a salir de casa\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La guía clasifica 'temor a salir de casa' como un síntoma que limita la vida diaria, lo cual es consistente con 'Preferente'. Sin embargo, la descripción 'Crisis de angustia cada semana' sugiere una recurrencia que, si no está controlada, podría considerarse un signo de alarma que requiere más atención que solo 'Preferente', aunque la guía no lo especifica como 'Urgente'. No obstante, el error más claro es que la guía no debe subestimar el riesgo; dado que la crisis de angustia es un síntoma de alarma en salud mental, y la guía solo menciona 'Preferente' sin más matices, se mantiene la objeción por precaución, aunque la clasificación 'Preferente' es plausible según la guía.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1224,
+  "tokens_salida": 201
+}

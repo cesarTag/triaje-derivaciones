@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Incontinencia urinaria leve al toser desde hace años.</texto>",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"incontinencia\", \"estado\": \"afirmado\", \"cita\": \"Incontinencia urinaria leve al toser desde hace años.\"}], \"otros_hallazgos\": [], \"agudeza\": \"meses o más\", \"intensidad\": \"leve\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": null, \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable, sin alarma inmediata.\", \"cita\": \"Incontinencia urinaria leve al toser desde hace años.\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2089,
+  "tokens_salida": 151
+}

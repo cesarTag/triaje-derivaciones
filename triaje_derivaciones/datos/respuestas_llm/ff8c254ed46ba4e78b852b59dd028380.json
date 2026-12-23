@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Molestia leve de codo por trabajo con computador, mejora con reposo.</texto>",
+  "contenido": "{\n  \"motivo\": \"Molestia leve de codo por trabajo con computador\",\n  \"cita\": \"Molestia leve de codo por trabajo con computador, mejora con reposo.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 628,
+  "tokens_salida": 55
+}

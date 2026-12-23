@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Control de presión arterial bien controlada.</texto>",
+  "contenido": "{\n  \"motivo\": \"Control de presión arterial estable\",\n  \"cita\": \"Control de presión arterial bien controlada.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 619,
+  "tokens_salida": 40
+}

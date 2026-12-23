@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.</texto>",
+  "contenido": "{\"motivo\": \"Soplo cardíaco nuevo en control\", \"cita\": \"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 629,
+  "tokens_salida": 44
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Erupción leve en las manos por un detergente, sin fiebre.</texto>",
+  "contenido": "{\"motivo\": \"Erupción leve en manos por detergente\", \"cita\": \"Erupción leve en las manos por un detergente, sin fiebre.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 625,
+  "tokens_salida": 40
+}

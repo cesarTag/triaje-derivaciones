@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Acné leve; quiere evaluar tratamiento.</texto>",
+  "contenido": "{\n  \"motivo\": \"Evaluación de tratamiento para acné leve\",\n  \"cita\": \"Acné leve; quiere evaluar tratamiento.\",\n  \"urgencia\": \"Regular\"\n}",
+  "tokens_entrada": 620,
+  "tokens_salida": 44
+}

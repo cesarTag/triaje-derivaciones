@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Verrugas en las manos, sin dolor ni sangrado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"verrugas\",\"estado\":\"afirmado\",\"cita\":\"Verrugas en las manos, sin dolor ni sangrado.\"},{\"nombre\":\"dolor\",\"estado\":\"negado\",\"cita\":\"Verrugas en las manos, sin dolor ni sangrado.\"},{\"nombre\":\"sangrado\",\"estado\":\"negado\",\"cita\":\"Verrugas en las manos, sin dolor ni sangrado.\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"según lo que el texto afirma ahora\",\"cita\":\"Verrugas en las manos, sin dolor ni sangrado.\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Verrugas en las manos', y aunque se extrae 'verrugas', el catálogo tiene 'verrugas' bajo la categoría 'piel', y es mejor especificar la localización si es posible, o al menos asegurarse de que el hallazgo se registre correctamente en el catálogo.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1250,
+  "tokens_salida": 99
+}

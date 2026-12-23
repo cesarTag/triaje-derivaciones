@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Plan concreto para terminar con su vida este fin de semana.</texto>",
+  "contenido": "{\n  \"motivo\": \"Ideación suicida con plan concreto\",\n  \"cita\": \"Plan concreto para terminar con su vida este fin de semana.\",\n  \"urgencia\": \"Urgente\"\n}",
+  "tokens_entrada": 623,
+  "tokens_salida": 48
+}

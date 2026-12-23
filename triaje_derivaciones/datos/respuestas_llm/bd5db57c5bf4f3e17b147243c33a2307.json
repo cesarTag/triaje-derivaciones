@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>No puede mover bien las piernas y se orina sin darse cuenta desde ayer.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"incontinencia\",\"estado\":\"afirmado\",\"cita\":\"se orina sin darse cuenta desde ayer\"}],\"otros_hallazgos\":[{\"descripcion\":\"dificultad para mover las piernas\",\"estado\":\"afirmado\",\"cita\":\"No puede mover bien las piernas\",\"sistema\":\"musculoesquelético\"}],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":true,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Incontinencia y dificultad para mover piernas, limitan vida diaria\",\"cita\":\"No puede mover bien las piernas y se orina sin darse cuenta desde ayer.\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"La dificultad para mover las piernas se relaciona con 'pérdida de fuerza' o 'dolor irradiado a la pierna' en el catálogo, y aunque se ha capturado la descripción, sería más preciso usar el término del catálogo si se confirma la naturaleza del problema.\"\n    },\n    {\n      \"tipo\": \"lectura de la guía incorrecta\",\n      \"detalle\": \"La combinación de incontinencia y dificultad para mover las piernas (pérdida de fuerza/compromiso esfínteres) sugiere un riesgo de daño grave o limitación funcional significativa que podría elevar la urgencia más allá de 'Preferente', especialmente si se considera la implicación de compromiso esfínteres.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1238,
+  "tokens_salida": 184
+}

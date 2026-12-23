@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Pcte c/ dolor toracico opresivo y sudoracion.</texto>",
+  "contenido": "{\"motivo\": \"Dolor torácico opresivo con sudoración\", \"cita\": \"dolor toracico opresivo y sudoracion\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 627,
+  "tokens_salida": 45
+}

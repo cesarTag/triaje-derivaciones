@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"bocio\",\"estado\":\"afirmado\",\"cita\":\"Bocio que creció en los últimos meses\"},{\"nombre\":\"dificultad para tragar\",\"estado\":\"afirmado\",\"cita\":\"dificultad leve para tragar\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"leve\",\"evolucion\":\"empeora o cambia\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":\"endocrinología\",\"lectura_de_la_guia\":{\"razon\":\"Síntoma progresivo que limita la vida diaria sin riesgo inmediato\",\"cita\":\"Bocio que creció en los últimos meses con dificultad leve para tragar\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'dificultad leve para tragar', que corresponde al hallazgo 'dificultad para tragar' en el catálogo digestivo, pero no se ha incluido en la lista de hallazgos.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1245,
+  "tokens_salida": 84
+}

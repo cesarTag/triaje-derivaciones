@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>No siente las piernas y tiene incontinencia de orina desde anoche.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"pérdida de fuerza\",\"estado\":\"afirmado\",\"cita\":\"No siente las piernas\"},{\"nombre\":\"incontinencia\",\"estado\":\"afirmado\",\"cita\":\"incontinencia de orina desde anoche\"}],\"otros_hallazgos\":[],\"agudeza\":\"horas\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":true,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Pérdida de fuerza e incontinencia sugieren riesgo de daño grave.\",\"cita\":\"No siente las piernas y tiene incontinencia de orina desde anoche.\",\"urgencia\":\"Urgente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'incontinencia de orina', y aunque se extrae 'incontinencia', el catálogo tiene 'incontinencia' bajo 'musculoesquelético' asociado a 'pérdida de fuerza' o 'incontinencia' como concepto general. Se debería asegurar que el hallazgo se mapee correctamente o si es un hallazgo específico de incontinencia urinaria.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1232,
+  "tokens_salida": 120
+}

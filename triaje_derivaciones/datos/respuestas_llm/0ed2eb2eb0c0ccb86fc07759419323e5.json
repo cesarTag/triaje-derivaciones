@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Ampolla en el talón por zapatos nuevos.</texto>",
+  "contenido": "{\"motivo\": \"Ampolla en el talón por zapatos nuevos\", \"cita\": \"Ampolla en el talón por zapatos nuevos.\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 621,
+  "tokens_salida": 37
+}

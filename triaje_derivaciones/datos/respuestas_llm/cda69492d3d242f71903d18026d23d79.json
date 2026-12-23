@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Dice que quiere matarse y ya compró los remedios para hacerlo.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- lectura de la guía incorrecta: La guía establece que 'ideas de suicidio con plan' es un signo de riesgo vital en pocas horas o días, lo cual justifica la etiqueta 'Urgente'. La extracción lo ha clasificado correctamente, pero el detalle de la razón es demasiado específico y no se debe sobreinterpretar la guía. Sin embargo, el error más grave es que la guía indica que 'ideas de suicidio con plan' es un criterio de 'Urgente', y la extracción lo ha capturado correctamente, por lo que no hay un error de subestimación evidente, pero se debe revisar si el estado 'afirmado' es suficiente para justificar la urgencia sin más matices.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideación suicida con plan\", \"estado\": \"afirmado\", \"cita\": \"quiere matarse y ya compró los remedios para hacerlo\"}], \"otros_hallazgos\": [], \"agudeza\": \"horas\", \"intensidad\": \"alta\", \"evolucion\": \"no indicada\", \"impacto_funcional\": false, \"tipo_consulta\": \"síntomas\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Riesgo vital por ideación suicida con plan actual.\", \"cita\": \"quiere matarse y ya compró los remedios para hacerlo\", \"urgencia\": \"Urgente\"}}",
+  "tokens_entrada": 2254,
+  "tokens_salida": 164
+}

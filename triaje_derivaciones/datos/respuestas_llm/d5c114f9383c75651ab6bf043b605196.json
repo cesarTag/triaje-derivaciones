@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Aftas en la boca recurrentes, sin fiebre.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"lesiones en mucosas\",\"estado\":\"afirmado\",\"cita\":\"Aftas en la boca recurrentes\"},{\"nombre\":\"fiebre\",\"estado\":\"negado\",\"cita\":\"sin fiebre\"}],\"otros_hallazgos\":[],\"agudeza\":\"no indicada\",\"intensidad\":\"no indicada\",\"evolucion\":\"no indicada\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Lesiones leves sin signos de alarma ni riesgo vital\",\"cita\":\"Aftas en la boca recurrentes, sin fiebre\",\"urgencia\":\"Regular\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'Aftas en la boca recurrentes', que se mapea mejor al catálogo como 'lesiones en mucosas', pero la extracción solo lo incluye en 'hallazgos' sin especificar si es un hallazgo principal o secundario, y no hay un error de omisión claro, pero se podría mejorar la estructura.\"\n    }\n  ]\n}",
+  "tokens_entrada": 1209,
+  "tokens_salida": 107
+}

@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>Caída con herida abierta en la pierna y el hueso se ve.</texto>",
+  "contenido": "{\"motivo\": \"Herida abierta con exposición ósea tras caída\", \"cita\": \"Caída con herida abierta en la pierna y el hueso se ve.\", \"urgencia\": \"Urgente\"}",
+  "tokens_entrada": 628,
+  "tokens_salida": 46
+}

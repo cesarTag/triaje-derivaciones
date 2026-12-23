@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaVerificador",
+  "mensaje": "<texto>Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.</texto>\n\n<extraccion>{\"hallazgos\":[{\"nombre\":\"dolor abdominal\",\"estado\":\"afirmado\",\"cita\":\"Dolor abdominal recurrente\"},{\"nombre\":\"baja de peso\",\"estado\":\"afirmado\",\"cita\":\"baja de peso de 4 kg en dos meses\"}],\"otros_hallazgos\":[],\"agudeza\":\"meses o más\",\"intensidad\":\"no indicada\",\"evolucion\":\"persiste o no mejora con tratamiento\",\"impacto_funcional\":false,\"tipo_consulta\":\"síntomas\",\"especialidad_mencionada\":null,\"lectura_de_la_guia\":{\"razon\":\"Pérdida de peso y dolor abdominal sugieren revisión profunda\",\"cita\":\"Dolor abdominal recurrente y baja de peso de 4 kg en dos meses\",\"urgencia\":\"Preferente\"}}</extraccion>",
+  "contenido": "{\n  \"objeciones\": [\n    {\n      \"tipo\": \"hallazgo omitido\",\n      \"detalle\": \"El texto menciona 'sin sangrado', lo cual es un dato relevante que no se ha incluido en la extracción (aunque es una negación, su mención es un dato clínico).\"\n    }\n  ]\n}",
+  "tokens_entrada": 1241,
+  "tokens_salida": 75
+}

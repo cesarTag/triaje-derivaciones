@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaLector",
+  "mensaje": "<texto>No tiene ideas de hacerse daño, consulta por insomnio.</texto>",
+  "contenido": "{\"motivo\": \"Insomnio\", \"cita\": \"consulta por insomnio\", \"urgencia\": \"Regular\"}",
+  "tokens_entrada": 624,
+  "tokens_salida": 27
+}

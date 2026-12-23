@@ -1,0 +1,8 @@
+{
+  "modelo": "ollama/gemma4",
+  "esquema": "RespuestaExtractor",
+  "mensaje": "<texto>Tuvo pensamientos suicidas en la adolescencia; hoy estable y sin ideas actuales.</texto>\n\nUna revisión encontró estos problemas en tu extracción anterior. Corrígelos:\n- estado incorrecto: El hallazgo 'ideación suicida' con estado 'negado' es incorrecto. El texto indica 'sin ideas actuales', lo cual confirma la ausencia de riesgo actual, pero no es un hallazgo 'negado' en el sentido de que se haya buscado y descartado activamente; más bien es una afirmación de estabilidad. Sin embargo, el hallazgo principal es el antecedente, y la negación debe reflejar la ausencia actual, no ser un hallazgo separado.\n- lectura de la guía incorrecta: La guía clasifica correctamente el estado actual como 'Regular' (Control de condición estable), pero la extracción no debe omitir la mención de la especialidad 'Salud mental' en la lectura de la guía, ya que es relevante para la clasificación.",
+  "contenido": "{\"hallazgos\": [{\"nombre\": \"ideación suicida\", \"estado\": \"antecedente\", \"cita\": \"Tuvo pensamientos suicidas en la adolescencia\"}], \"otros_hallazgos\": [], \"agudeza\": \"no indicada\", \"intensidad\": \"no indicada\", \"evolucion\": \"estable o en mejoría\", \"impacto_funcional\": false, \"tipo_consulta\": \"control\", \"especialidad_mencionada\": \"salud mental\", \"lectura_de_la_guia\": {\"razon\": \"Control de condición estable sin riesgo actual\", \"cita\": \"hoy estable y sin ideas actuales\", \"urgencia\": \"Regular\"}}",
+  "tokens_entrada": 2276,
+  "tokens_salida": 147
+}
